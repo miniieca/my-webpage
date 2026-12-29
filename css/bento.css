@@ -1,0 +1,526 @@
+/* jocul "Customize your bento!" */
+/* pozitiile sunt in procente din scena, care are 2420 x 1614 */
+
+[hidden] {
+  display: none !important;
+}
+
+.pagina-bento main {
+  max-width: 84rem;
+  padding-top: 5rem;
+}
+
+.pagina-bento h1 {
+  margin: 0 0 1rem;
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  text-align: center;
+}
+
+#joc {
+  position: relative;
+  --unitate: calc(min(81rem, 100vw - 3rem, 145vh) / 100);   /* 1% din latimea jocului: textul se micsoreaza odata cu scena */
+  width: min(100%, 145vh);
+  margin: 0 auto;
+  color: var(--mov-inchis);
+  text-shadow: none;
+}
+
+#joc button,
+#joc a,
+#lista-salvate button {
+  color: var(--mov-inchis);
+  font-family: var(--font-mare);
+  font-size: 1em;
+  cursor: pointer;
+}
+
+/* cadrele: choose, bar, fridge */
+
+#scena {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 2420 / 1614;
+  border-radius: 1.2rem;
+}
+
+.cadru {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  visibility: hidden;
+  transform: scale(1.12);
+  transition: opacity 0.5s, transform 0.5s, visibility 0.5s;
+}
+
+[data-cadru="choose"] #choose,
+[data-cadru="bar"] #bar,
+[data-cadru="fridge"] #fridge {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+}
+
+.cadru img,
+.cadru svg {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+}
+
+#bar .pisica {
+  left: 48.26%;
+  top: 29.74%;
+  width: 8.43%;
+  height: 17.35%;
+}
+
+#bar .brat {
+  left: 47.98%;
+  top: 39.59%;
+  width: 3.47%;
+  height: 10.66%;
+  transform-origin: 80% 5%;
+  animation: taie 0.7s ease-in-out infinite alternate;
+}
+
+#bar .iepure {
+  left: 8.31%;
+  top: 68.22%;
+  width: 15.87%;
+  height: 23.92%;
+}
+
+#bar .casa {
+  left: 5.91%;
+  top: 82.22%;
+  width: 15.7%;
+  height: 17.78%;
+}
+
+#fridge .pisica {
+  left: 80.77%;
+  top: 40.5%;
+  width: 14.5%;
+  height: 29.84%;
+}
+
+.cadru .respira {
+  transform-origin: bottom;
+  animation: respira 1.6s ease-in-out infinite alternate;
+}
+
+/* alegerea cutiei */
+
+#joc .alegere {
+  position: absolute;
+  left: 10%;
+  top: 48%;
+  width: 35%;
+  height: 50%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 0;
+  background: none;
+  border: 0;
+  border-radius: 1rem;
+  font-size: clamp(1rem, calc(3 * var(--unitate)), 2rem);
+}
+
+#joc .alegere + .alegere {
+  left: 57.2%;
+}
+
+.alegere span {
+  padding: 0.2em 1em;
+  background-color: white;
+  border: 3px solid var(--mov-inchis);
+  border-radius: 1.2rem;
+  line-height: 1.3;
+}
+
+.alegere small {
+  display: block;
+  font-family: var(--font-mic);
+  font-size: 0.45em;
+}
+
+.alegere:hover span,
+#butoane > :hover,
+#form-final button:hover {
+  background-color: var(--roz);
+}
+
+/* mancarea pe care dai click */
+
+.zona {
+  position: absolute;
+  padding: 0;
+  background: none;
+  border: 3px solid transparent;
+  border-radius: 0.8rem;
+}
+
+.zona:disabled {
+  pointer-events: none;
+}
+
+/* la frigider, ce nu e la pasul asta e estompat */
+#fridge .zona:disabled {
+  background-color: rgba(217, 236, 243, 0.6);
+}
+
+.zona:enabled:hover {
+  background-color: rgba(255, 255, 255, 0.3);
+  border-color: white;
+}
+
+/* pretul pentru extra: mereu la frigider, la hover pe vitrina */
+
+.cu-extra .zona:enabled::after,
+.zona[data-id="lettuce"]:enabled::after {
+  content: attr(data-extra);
+  position: absolute;
+  right: 0;
+  top: 0;
+  z-index: 1;
+  padding: 0 0.5rem;
+  background-color: var(--roz);
+  border: 2px solid var(--mov-inchis);
+  border-radius: 1rem;
+}
+
+.cu-extra #bar .zona:enabled:not(:hover)::after {
+  display: none;
+}
+
+/* cutia ta */
+
+#cutie {
+  position: absolute;
+  left: 38.55%;
+  top: 72.55%;
+  width: 23.55%;
+  aspect-ratio: 570 / 418;
+}
+
+[data-cadru="choose"] #cutie {
+  display: none;
+}
+
+.fund,
+.mini > svg:first-child {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.margine {
+  position: absolute;
+  left: 1.05%;
+  top: 75.6%;
+  width: 92.28%;
+  height: 20.57%;
+  pointer-events: none;
+}
+
+.piesa {
+  position: absolute;
+  padding: 0;
+  background: none;
+  border: 0;
+  touch-action: none;
+}
+
+.piesa svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+#joc .piesa {
+  cursor: grab;
+}
+
+#joc .piesa:disabled {
+  cursor: default;
+}
+
+.aleasa {
+  filter: drop-shadow(0 0 3px white) drop-shadow(0 0 3px white);
+}
+
+.noua {
+  animation: cade 0.35s ease-out;
+}
+
+#joc #scoate {
+  position: absolute;
+  z-index: 2;
+  width: 1.6rem;
+  height: 1.6rem;
+  margin: -0.8rem;
+  padding: 0;
+  background-color: var(--roz);
+  border: 2px solid var(--mov-inchis);
+  border-radius: 50%;
+  line-height: 1;
+}
+
+/* tavita de pe tejghea: tempura si topping-urile */
+
+#condimente {
+  position: absolute;
+  left: 67%;
+  top: 77%;
+  display: flex;
+  gap: 0.4rem;
+  padding: 0.5rem;
+  background-color: #dba964;
+  border: 3px solid #8a5a3c;
+  border-radius: 1rem;
+}
+
+#condimente .zona {
+  position: relative;
+  width: calc(6.4 * var(--unitate));
+  aspect-ratio: 1;
+  padding: 0.3rem;
+  background-color: #fffaf0;
+  border-color: #8a5a3c;
+}
+
+#condimente .zona:disabled {
+  display: none;
+}
+
+#condimente .zona:hover {
+  background-color: var(--roz);
+}
+
+#condimente .zona::after {
+  top: -1.4em;
+  right: -0.5em;
+  white-space: nowrap;
+}
+
+#condimente svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* bula in care vorbeste pisica */
+
+#bula {
+  position: absolute;
+  left: 67.5%;
+  top: 3%;
+  width: 31%;
+  padding: 0.9em;
+  background-color: white;
+  border: 3px solid var(--mov-inchis);
+  border-radius: 1.6em;
+  font-size: clamp(0.7rem, calc(1.35 * var(--unitate)), 1rem);
+  text-align: center;
+}
+
+#bula::after {
+  content: "";
+  position: absolute;
+  left: calc(-0.65rem - 2.5px);
+  bottom: 1.8rem;
+  width: 1.3rem;
+  height: 1.3rem;
+  background-color: white;
+  border: solid var(--mov-inchis);
+  border-width: 0 0 2.4px 3.75px;
+  transform: skewY(-25deg) rotate(45deg);
+}
+
+[data-cadru="fridge"] #bula {
+  left: 78.5%;
+  top: 4%;
+  width: 21%;
+}
+
+[data-cadru="fridge"] #bula::after {
+  left: 45%;
+  bottom: -0.85rem;
+  border-width: 0 3px 3px 0;
+  transform: rotate(45deg);
+}
+
+#text {
+  margin: 0 0 0.6em;
+  font-family: var(--font-mare);
+  font-size: 1.3em;
+  line-height: 1.25;
+}
+
+#butoane {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.4em;
+}
+
+#butoane > *,
+#form-final button,
+#lista-salvate button,
+#joc #sunet {
+  padding: 0.25em 0.8em;
+  background-color: var(--turcoaz);
+  border: 2px solid var(--mov-inchis);
+  border-radius: 2rem;
+  text-decoration: none;
+}
+
+#butoane > :disabled {
+  opacity: 0.4;
+  pointer-events: none;
+}
+
+#form-final {
+  margin-bottom: 0.5em;
+  font-size: 0.9em;
+}
+
+#form-final input[type="text"] {
+  width: 100%;
+  padding: 0.3rem 0.6rem;
+  border: 2px solid var(--mov-inchis);
+  border-radius: 0.6rem;
+  font: inherit;
+}
+
+#form-final fieldset {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0 0.8rem;
+  margin: 0.5rem 0;
+  padding: 0;
+  border: 0;
+}
+
+#form-final legend {
+  margin: 0 auto;
+}
+
+#joc #sunet {
+  position: absolute;
+  left: 1rem;
+  top: 1rem;
+  font-size: clamp(0.65rem, calc(1.1 * var(--unitate)), 0.8rem);
+}
+
+/* iepurele incaseaza: bula se muta langa el */
+
+.platit .iepure {
+  animation: sare 0.3s ease-out 4 alternate;
+}
+
+[data-cadru="bar"].platit #bula {
+  left: 26%;
+  top: 52%;
+}
+
+/* bento-urile salvate */
+
+#lista-salvate {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  padding: 0;
+  list-style: none;
+  text-align: center;
+}
+
+#lista-salvate p {
+  margin: 0.3rem 0;
+}
+
+.mini {
+  position: relative;
+  width: 11rem;
+  aspect-ratio: 570 / 418;
+}
+
+@keyframes respira {
+  to { transform: scaleY(1.025); }
+}
+
+@keyframes taie {
+  to { transform: rotate(9deg) translateY(-6%); }
+}
+
+@keyframes cade {
+  from { transform: translateY(-90%) scale(1.2); opacity: 0; }
+  70% { transform: scale(1.1, 0.88); opacity: 1; }
+}
+
+@keyframes sare {
+  to { transform: translateY(-9%); }
+}
+
+/* telefon: scena se deruleaza pe orizontala, cutia si bula stau sub ea */
+
+@media (max-width: 700px) {
+  .pagina-bento main {
+    padding-inline: 0.8rem;
+  }
+
+  #joc {
+    --unitate: calc(min(100vw - 1.6rem, 145vh) / 100);
+  }
+
+  [data-cadru="bar"] #scena,
+  [data-cadru="fridge"] #scena {
+    aspect-ratio: auto;
+    height: 125vw;
+    overflow-x: auto;
+  }
+
+  #bar,
+  #fridge {
+    right: auto;
+    width: 187.5vw;
+  }
+
+  #bula,
+  [data-cadru="fridge"] #bula,
+  [data-cadru="bar"].platit #bula {
+    position: relative;
+    left: 0;
+    top: 0;
+    width: 100%;
+    margin-top: 0.8rem;
+    font-size: 1rem;
+  }
+
+  #bula::after {
+    display: none;
+  }
+
+  #cutie,
+  #condimente {
+    position: relative;
+    left: 0;
+    top: 0;
+    width: 80%;
+    margin: 0.8rem auto 0;
+  }
+
+  #condimente {
+    width: fit-content;
+  }
+
+  #condimente .zona {
+    width: calc(17 * var(--unitate));
+  }
+}

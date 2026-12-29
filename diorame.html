@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+
+    <meta charset="utf-8">
+    <meta name="robots" content="noindex">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>miniieca - Dioramas</title>
+    <meta name="author" content="Eca">
+    <meta name="description" content="miniieca: a miniiverse of handmade dioramas and miniatures">
+    <meta name="keywords" content="miniatures, dioramas, creativity, crafts">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BioRhyme:wght@200..800&amp;family=Cherry+Bomb+One&amp;family=Caprasimo&amp;family=Shrikhand&amp;display=swap">
+    <link rel="stylesheet" href="https://use.typekit.net/ypb1xny.css">
+
+    <link rel="stylesheet" href="css/comun.css">
+    <link rel="stylesheet" href="css/diorame.css">
+    <script src="js/lang.js" defer></script>
+    <script src="js/miscare.js" defer></script>
+    <script src="js/video.js" defer></script>
+    <script src="js/diorame.js" defer></script>
+    <link rel="icon" type="image/png" href="img/favicon.png">
+
+  </head>
+
+  <body>
+
+    <video id="fundal-diorame" autoplay muted loop playsinline poster="img/fundal-diorame.jpg">
+      <source src="media/fundal-diorame.mp4" type="video/mp4">
+    </video>
+
+    <header>
+      <input type="checkbox" id="meniu-toggle">
+      <label for="meniu-toggle">
+        <svg class="icon-casa" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 11 L12 3 L21 11"/>
+          <path d="M5 9.5 V20 H19 V9.5"/>
+          <path d="M10 20 V14 H14 V20"/>
+        </svg>
+        <span class="doar-cititor">Menu</span>
+      </label>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="diorame.html">Dioramas</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+          <li><a href="merch.html">Merch</a></li>
+        </ul>
+      </nav>
+      <div class="butoane-sus">
+        <button type="button" id="buton-miscare"><span class="opreste">Pause motion</span><span class="porneste">Play motion</span></button>
+        <button type="button" id="buton-limba" title="Change language"><span class="limba-en">EN</span> / <span class="limba-ro">RO</span></button>
+      </div>
+    </header>
+
+    <main>
+
+      <section id="inspired">
+        <h1>Dioramas</h1>
+        <p class="subtitlu"><dfn>diorama</dfn> <span class="tip-cuvant">(noun)</span> – a tiny universe in miniature: a real or imagined scene, shrunk down and brought to life with craft, storytelling and lots of tiny details.</p>
+        <p class="get-inspired">Get inspired!</p>
+        <a href="#povestea" class="steluta">
+          <svg viewBox="0 0 100 100" aria-hidden="true">
+            <polygon points="50.0,13.0 62.9,35.2 88.0,40.6 70.9,59.8 73.5,85.4 50.0,75.0 26.5,85.4 29.1,59.8 12.0,40.6 37.1,35.2"/>
+          </svg>
+          <span>a little story</span>
+        </a>
+      </section>
+
+      <section id="my-work" class="rand">
+        <h2>My work</h2>
+        <input type="radio" name="work" id="cake-shop">
+        <input type="radio" name="work" id="magic-burrow">
+        <input type="radio" name="work" id="sushi-shop">
+        <input type="radio" name="work" id="work-inchis">
+        <div class="butoane">
+          <label for="cake-shop" class="buton-diorama">My first diorama <span>H.K. Cake Shop</span></label>
+          <label for="magic-burrow" class="buton-diorama">~&nbsp;The Magic Burrow&nbsp;~</label>
+          <label for="sushi-shop" class="buton-diorama">My latest diorama <span>H.K. Sushi &amp; Bento Shop</span></label>
+        </div>
+
+        <article id="f-cake-shop" class="fereastra">
+          <div class="cake-intro">
+            <video src="media/cake/intro-loop.mp4" poster="img/cake/intro-poster.jpg" autoplay muted loop playsinline aria-hidden="true"></video>
+            <h3>Hello Kitty's Cake Shop</h3>
+          </div>
+
+          <section class="sectiune rand-2col">
+            <video class="video-hover" src="media/cake/v2.mp4" muted playsinline preload="auto"></video>
+            <div>
+              <h4>Where it all began</h4>
+              <p>When I was little, a girl in my kindergarten had a Hello Kitty cake shop toy set. I never got one, so I decided to build my own, but more creative.</p>
+              <p>At sixteen, I finally did it, all from memory, without my old sketchbook. My very first diorama, with every Sanrio character made by hand.</p>
+            </div>
+          </section>
+
+          <section class="sectiune rand-2col invers poza-mica">
+            <div>
+              <h4>Every treat, handmade</h4>
+              <p>Before the shop came to life, I made every tiny treat by hand: cakes, donuts, cookies, little pastries and, of course, the characters.</p>
+              <p>Here they are, all lined up and ready to go on the shelves!</p>
+            </div>
+            <a href="#mare-cake-dulciuri" class="zoom"><img src="img/cake/dulciuri.jpg" alt="All the tiny handmade treats and Sanrio characters lined up on a tray"></a>
+          </section>
+
+          <label for="work-inchis" class="inchide" title="Close"><span aria-hidden="true">×</span><span class="doar-cititor">Close</span></label>
+        </article>
+
+        <article id="f-magic-burrow" class="fereastra">
+          <div class="intro-diorama vertical">
+            <div class="text-intro">
+              <h3>The Magic Burrow</h3>
+              <a href="#mare-burrow-welcome" class="zoom cerc cerc-welcome"><img src="img/burrow/welcome.jpg" alt="The little wooden welcome sign at the entrance of the burrow"></a>
+              <p>Hidden beneath moss and ferns, there is a little sanctuary where magic feels real: the Magic Burrow.</p>
+              <p>It's home to a whimsical community of forest dwellers who spend their days brewing potions and studying ancient crystals.</p>
+              <p>I wanted it to feel like an enchanted forest, cozy and mystical, so I used natural textures: preserved moss, tiny crystals and handmade toadstools. Everything except the crystals is made from scratch, even the tiny figurines.</p>
+              <p class="link-yt">(<a href="https://www.youtube.com/@miniieca" target="_blank" rel="noopener">Watch how I put it together on my YouTube channel</a>)</p>
+            </div>
+            <div class="poza-contopita straturi">
+              <span class="strat strat-blur-mare"><img src="img/burrow/principala.jpg" alt=""></span>
+              <span class="strat strat-blur"><img src="img/burrow/principala.jpg" alt=""></span>
+              <a href="#mare-burrow-principala" class="strat strat-clar zoom"><img src="img/burrow/principala.jpg" alt="The Magic Burrow: a mossy arch with potion shelves, toadstools, a bunny and an owl"></a>
+            </div>
+          </div>
+          <section class="sectiune rand-2col">
+            <a href="#mare-burrow-personajele" class="zoom"><img src="img/burrow/personajele.jpg" alt="The residents of the burrow: bunnies and cats around a crystal ball and a cauldron"></a>
+            <div>
+              <h4>Meet the residents</h4>
+              <p>The burrow is home to a whimsical little community of forest dwellers: bunnies, cats and other tiny friends, each one made from scratch.</p>
+              <p>Between brewing potions in the cauldron and reading the future in the crystal ball, there's always something going on down here.</p>
+            </div>
+          </section>
+
+          <section class="sectiune">
+            <h4>A day in the burrow</h4>
+            <div class="trei-poze">
+              <figure>
+                <a href="#mare-burrow-act1" class="zoom"><img src="img/burrow/act1.jpg" alt="A cat reading a book on a checkered blanket, next to a black cat with a broom"></a>
+              </figure>
+              <figure>
+                <a href="#mare-burrow-the-shelf" class="zoom"><img src="img/burrow/the-shelf.jpg" alt="The shelf full of potion bottles, crystals and tiny books"></a>
+              </figure>
+              <figure>
+                <a href="#mare-burrow-act2" class="zoom"><img src="img/burrow/act2.jpg" alt="A witch cat brewing a potion in the cauldron"></a>
+              </figure>
+            </div>
+          </section>
+
+          <section class="sectiune rand-2col invers">
+            <div>
+              <h4>Cozy corners</h4>
+              <p>I wanted the burrow to feel warm and lived-in: shelves full of potions and crystals, a little ladder, soft moss everywhere and toadstools big enough to sit on.</p>
+              <a href="#mare-burrow-mushy" class="zoom cerc cerc-mushy"><img src="img/burrow/mushy.jpg" alt="Mushy, the little bunny with a mushroom hat"></a>
+              <p>And this is Mushy, the little bunny with the mushroom hat: the sweetest resident of the burrow!</p>
+            </div>
+            <a href="#mare-burrow-cosy" class="zoom"><img src="img/burrow/cosy.jpg" alt="A cozy corner of the burrow with shelves, a ladder and big toadstools"></a>
+          </section>
+
+          <label for="work-inchis" class="inchide" title="Close"><span aria-hidden="true">×</span><span class="doar-cititor">Close</span></label>
+        </article>
+
+        <article id="f-sushi-shop" class="fereastra">
+          <div class="intro-diorama">
+            <div class="text-intro">
+              <h3>Hello Kitty's Sushi &amp; Bento Shop</h3>
+              <p>Welcome to my sushi shop! It's a traditional Japanese sushi &amp; bento shop with a Sanrio twist.</p>
+              <p>The shop took twelve months to build, but the idea is more than twelve years old. It's the other half of the «Food Food» shop!</p>
+              <p>Everything you see is made from scratch: the food, the characters and all the tiny details!</p>
+              <p class="link-yt">(<a href="https://www.youtube.com/@miniieca" target="_blank" rel="noopener">See how I made it on my YouTube channel</a>)</p>
+            </div>
+            <div class="poza-contopita straturi">
+              <span class="strat strat-blur-mare"><img src="img/sushi/principala.jpg" alt=""></span>
+              <span class="strat strat-blur"><img src="img/sushi/principala.jpg" alt=""></span>
+              <a href="#mare-sushi-principala" class="strat strat-clar zoom"><img src="img/sushi/principala.jpg" alt="Hello Kitty's Sushi and Bento Shop miniature diorama, seen from outside"></a>
+            </div>
+          </div>
+
+          <section class="sectiune">
+            <h4>It lights up!</h4>
+            <div class="pereche">
+              <figure>
+                <video class="video-hover" src="media/sushi/aragaz.mp4" muted playsinline preload="auto"></video>
+                <figcaption>The stove</figcaption>
+              </figure>
+              <figure>
+                <video class="video-hover" src="media/sushi/lampioane.mp4" muted playsinline preload="auto"></video>
+                <figcaption>The red lanterns</figcaption>
+              </figure>
+            </div>
+          </section>
+
+          <section class="sectiune">
+            <h4>The food</h4>
+            <p>All the food is handmade from scratch, just like everything else in the shop: sushi rolls, nigiri, bento boxes and crispy tempura shrimp, each one small enough to sit on a fingertip. And the best part? Hello Kitty and Cinnamoroll get to taste it too!</p>
+            <p>The menu comes straight from my kindergarten sketchbook: sushi, desserts, fast food, breakfast, dinner… and bento (yes, even pizza in a bento box).</p>
+            <div class="pereche">
+              <figure>
+                <a href="#mare-sushi-mancare" class="zoom"><img src="img/sushi/mancare.jpg" alt="Miniature sushi and bento boxes held between two fingers"></a>
+              </figure>
+              <figure>
+                <video class="video-hover" src="media/sushi/personaje.mp4" muted playsinline preload="auto"></video>
+                <figcaption>Lunch time! (stop motion)</figcaption>
+              </figure>
+            </div>
+          </section>
+
+          <section class="sectiune">
+            <h4>Inside the shop</h4>
+            <p class="text-detalii">The diorama lights up: the warm lights highlight the menu on the wall and the display case full of tiny goodies. And every shop needs someone at the register, so I also made Cinnamoroll from scratch, our cashier!</p>
+            <div class="galerie-poze">
+              <figure>
+                <a href="#mare-sushi-bucatarie2" class="zoom"><img src="img/sushi/bucatarie2.jpg" alt="Hello Kitty preparing sushi in the kitchen"></a>
+                <figcaption>Hello Kitty at work</figcaption>
+              </figure>
+              <figure>
+                <a href="#mare-sushi-interior" class="zoom"><img src="img/sushi/interior.jpg" alt="The shop interior seen from above"></a>
+                <figcaption>The interior</figcaption>
+              </figure>
+              <figure>
+                <a href="#mare-sushi-cinna" class="zoom"><img src="img/sushi/cinna.jpg" alt="Cinnamoroll at the cash register"></a>
+                <figcaption>Cinnamoroll, the cashier</figcaption>
+              </figure>
+            </div>
+          </section>
+
+          <label for="work-inchis" class="inchide" title="Close"><span aria-hidden="true">×</span><span class="doar-cititor">Close</span></label>
+        </article>
+      </section>
+
+      <section id="my-plans" class="rand">
+        <h2>What I plan</h2>
+        <input type="radio" name="plan" id="monitor">
+        <input type="radio" name="plan" id="tv-vintage">
+        <input type="radio" name="plan" id="masina-spalat">
+        <input type="radio" name="plan" id="plan-inchis">
+        <div class="butoane">
+          <label for="monitor" class="buton-diorama">Monitor <span>The Robots' Apartment</span></label>
+          <label for="tv-vintage" class="buton-diorama">Vintage TV <span>The Interdimensional Hub</span></label>
+          <label for="masina-spalat" class="buton-diorama">Washing machine <span>The Monsters' Laundromat</span></label>
+        </div>
+
+        <article id="f-monitor" class="fereastra">
+          <h3>The Robots' Apartment</h3>
+          <p class="eticheta-plan">Coming next · inside a vintage computer monitor</p>
+          <p>My most ambitious upcoming project: a home for a robot family, built inside the shell of a real vintage computer monitor. I want to turn &quot;dead&quot; technology into a living, breathing miniature world.</p>
+          <div class="plan-randuri">
+            <div class="plan-col">
+              <a href="#mare-robo-1" class="schita a1"><img src="img/planuri/robo-1.jpg" alt="Sketch of the monitor apartment: attic, family rooms and living room"></a>
+              <div class="plan-text t2">
+                <span class="numar" aria-hidden="true">02</span>
+                <h4>The rooms</h4>
+                <ul class="lista-zone">
+                  <li><strong>Living room</strong> – cozy but high-tech, with a custom TV area and modular furniture</li>
+                  <li><strong>Charging room</strong> – industrial, full of wires, glowing LEDs and metallic textures</li>
+                  <li><strong>Attic</strong> – a cluttered storage space for spare parts and robot memories</li>
+                </ul>
+              </div>
+              <a href="#mare-robo-3" class="schita a3"><img src="img/planuri/robo-3.jpg" alt="Sketch of the family rooms and the cozy corner"></a>
+            </div>
+            <div class="plan-col">
+              <div class="plan-text t1">
+                <span class="numar" aria-hidden="true">01</span>
+                <h4>A home on many levels</h4>
+                <p>The depth of the monitor lets me build the apartment on several levels, one above the other, connected by tiny ladders and cables. Every floor has its own purpose, from the living room at the bottom to the attic at the top.</p>
+              </div>
+              <a href="#mare-robo-2" class="schita a2"><img src="img/planuri/robo-2.jpg" alt="Sketch of the living room, the charging room and the attic"></a>
+              <div class="plan-text t3">
+                <span class="numar" aria-hidden="true">03</span>
+                <h4>The residents</h4>
+                <ul class="lista-zone">
+                  <li><strong>Bob &amp; Beep</strong> – the twins, in a high-energy room full of colorful wires and gadget parts</li>
+                  <li><strong>Parents &amp; Baby-Bot</strong> – an organized level with a charging station and a tiny nursery</li>
+                  <li><strong>Grandparents &amp; Kitty-Bot</strong> – a cozy retro-tech corner with a warmer, nostalgic feel</li>
+                </ul>
+                <p>All the robots will be made from scratch. Stay tuned for the first &quot;power-on&quot;!</p>
+              </div>
+            </div>
+          </div>
+          <label for="plan-inchis" class="inchide" title="Close"><span aria-hidden="true">×</span><span class="doar-cititor">Close</span></label>
+        </article>
+
+        <article id="f-tv-vintage" class="fereastra">
+          <h3>The Interdimensional Hub</h3>
+          <p class="eticheta-plan">Planned · inside a large vintage TV</p>
+          <p>My most complex diorama yet: a crossroads city inside a large vintage TV, where characters from different games, movies and dimensions meet.</p>
+          <div class="plan-randuri">
+            <div class="plan-col">
+              <a href="#mare-tv-1" class="schita a1"><img src="img/planuri/tv-1.jpg" alt="Sketch of the city inside the TV and its shops"></a>
+              <div class="plan-text t2">
+                <span class="numar" aria-hidden="true">02</span>
+                <h4>Screens within screens</h4>
+                <p>The buildings are made from even smaller TVs and computers, so the whole city feels like a nested reality, a little glitchy. The trickiest parts: the scale and the lighting.</p>
+                <p>At the Interdimensional Inn, travelers grab a drink downstairs and sleep upstairs, in pods built into tiny 1:10 TV sets.</p>
+              </div>
+              <a href="#mare-tv-3" class="schita a3"><img src="img/planuri/tv-3.jpg" alt="Sketch of the teleporter and the city"></a>
+            </div>
+            <div class="plan-col">
+              <div class="plan-text t1">
+                <span class="numar" aria-hidden="true">01</span>
+                <h4>Shops &amp; quests</h4>
+                <ul class="lista-zone">
+                  <li><strong>Merchant's Station</strong> – a mini TV shop (1:6) with armors, glowing potions and equipment</li>
+                  <li><strong>Arcade &amp; Oracle's Archive</strong> – a retro arcade, with an oracle upstairs who gives quest hints, keeps a Lost &amp; Found and exchanges coins for diamonds</li>
+                  <li><strong>Snack Kiosk</strong> – quick &quot;stat-boost&quot; snacks</li>
+                </ul>
+              </div>
+              <a href="#mare-tv-2" class="schita a2"><img src="img/planuri/tv-2.jpg" alt="Sketches of the inside of the TV"></a>
+              <div class="plan-text t3">
+                <span class="numar" aria-hidden="true">03</span>
+                <h4>The teleporter</h4>
+                <p>At first I wanted a tiny train or tram in the middle of the city. Then I reimagined it as a glowing teleporter: the gateway through which characters vanish into their next big adventure.</p>
+              </div>
+            </div>
+          </div>
+          <label for="plan-inchis" class="inchide" title="Close"><span aria-hidden="true">×</span><span class="doar-cititor">Close</span></label>
+        </article>
+
+        <article id="f-masina-spalat" class="fereastra">
+          <h3>The Monsters' Laundromat</h3>
+          <p class="eticheta-plan">Planned · inside a washing machine about a third of the real size</p>
+          <p>A magical ecosystem of laundry-themed monsters, living inside a custom-made washing machine.</p>
+          <div class="plan-randuri">
+            <div class="plan-col">
+              <a href="#mare-wm-1" class="schita a1"><img src="img/planuri/wm-1.jpg" alt="First sketch of the magic washing machine"></a>
+              <div class="plan-text t2">
+                <span class="numar" aria-hidden="true">02</span>
+                <h4>Who lives inside</h4>
+                <ul class="lista-zone">
+                  <li><strong>The Detergent Monster</strong> – lives in a tiny Japanese detergent box that opens into a hidden room</li>
+                  <li><strong>The tentacle resident</strong> – an octopus-like monster in an aquarium with floating pufferfish</li>
+                  <li><strong>Lint monsters' tea party</strong> – fluffy monsters on button chairs, sipping detergent tea</li>
+                </ul>
+              </div>
+              <a href="#mare-wm-3" class="schita a3"><img src="img/planuri/wm-3.jpg" alt="Sketches of the sock house and the lint monsters"></a>
+            </div>
+            <div class="plan-col">
+              <div class="plan-text t1">
+                <span class="numar" aria-hidden="true">01</span>
+                <h4>A machine full of secrets</h4>
+                <p>It will be fully interactive: you can open the front glass door and the back, to discover layers of hidden secrets. Even the detergent drawer on top pulls out, to reveal a secret micro-diorama.</p>
+              </div>
+              <a href="#mare-wm-2" class="schita a2"><img src="img/planuri/wm-2.jpg" alt="Sketch of the drum and the detergent monster"></a>
+              <div class="plan-text t3">
+                <span class="numar" aria-hidden="true">03</span>
+                <h4>Cozy little details</h4>
+                <ul class="lista-zone">
+                  <li><strong>The giant sock house</strong> – a lost sock turned into a cozy little house</li>
+                </ul>
+                <p>Plus glossy mismatched floor tiles, string lights, tiny clothes on drying lines and a tiny hammock.</p>
+              </div>
+            </div>
+          </div>
+          <label for="plan-inchis" class="inchide" title="Close"><span aria-hidden="true">×</span><span class="doar-cititor">Close</span></label>
+        </article>
+      </section>
+
+      <p class="secret"><a href="quiz.html#secret">psst… click to find the secret gallery</a></p>
+
+      <section id="ghid">
+        <h2>Wanna get into miniature-making?</h2>
+        <p>Miniatures are tiny versions of real or imagined places: a mix of crafting, storytelling and lots of detail. Here is my quick guide to get you started.</p>
+        <ol class="pasi">
+          <li>
+            <h3>Pick a story</h3>
+            <p>Start with a simple idea: a room, a moment, a place. Ask yourself: what is happening in your scene?</p>
+          </li>
+          <li>
+            <h3>Choose a scale</h3>
+            <p>Keep one scale for everything. 1:12 (dollhouse size) is great for beginners, 1:35 is popular for military dioramas and 1:64 is small and compact.</p>
+          </li>
+          <li>
+            <h3>Gather the basics</h3>
+            <p>Foam board or cardboard, balsa wood, clay, acrylic paints, PVA glue and super glue. Tools: a craft knife, tweezers, small brushes and sandpaper.</p>
+          </li>
+          <li>
+            <h3>Build in layers</h3>
+            <p>From big to small: base, main objects, details, finishing. Paint a base coat, add a wash for shadows and dry brush the highlights.</p>
+          </li>
+          <li>
+            <h3>Make it real</h3>
+            <p>Add dust, rust and cracks, grass and stones, tools and everyday clutter. Imperfection makes it realistic!</p>
+          </li>
+          <li>
+            <h3>Start small</h3>
+            <p>Finish small projects first: every finished piece teaches you more than a big one left halfway.</p>
+          </li>
+        </ol>
+        <p>Want to see it in action? Here are two of my videos:</p>
+        <div class="videoclipuri">
+          <iframe src="https://www.youtube.com/embed/-Dvz3Gt399c" title="YouTube video 1" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          <iframe src="https://www.youtube.com/embed/UWLKZBmorbo" title="YouTube video 2" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+      </section>
+
+      <section id="povestea" class="popup">
+        <video class="fundal-popup" src="media/about-fundal.mp4" poster="img/about-fundal.jpg" autoplay muted loop playsinline aria-hidden="true"></video>
+        <div class="popup-continut">
+          <div class="poveste">
+            <div class="poveste-intro">
+              <h2>How it all started</h2>
+              <p>In kindergarten, a girl in my group had a Hello Kitty cake shop toy set. It was everything I wanted, but I never got one. So I decided to build my own, but more creative.</p>
+              <p>I planned the whole thing in a sketchbook: a Hello Kitty restaurant called «Food Food», because there you could find all kinds of food:</p>
+            </div>
+            <figure class="caiet-coperta">
+              <a href="#mare-poveste-magazinul" class="zoom"><img src="img/poveste/magazinul.jpg" alt="Sketchbook page: the Hello Kitty restaurant, drawn at five"></a>
+              <figcaption>«Food Food», drawn when I was five</figcaption>
+            </figure>
+            <ul class="meniu">
+              <li><span>sushi,</span><a href="#mare-poveste-sushi-pag-incompleta" class="zoom"><img src="img/poveste/cerc-sushi-pag-incompleta.webp" alt="Sketchbook sushi platter"></a></li>
+              <li><span>dessert,</span><a href="#mare-poveste-desert1" class="zoom"><img src="img/poveste/cerc-desert1.webp" alt="Sketchbook plate full of desserts"></a></li>
+              <li><span>fast food,</span><a href="#mare-poveste-fastfood" class="zoom"><img src="img/poveste/cerc-fastfood.webp" alt="Sketchbook plate with fast food"></a></li>
+              <li><span>breakfast,</span><a href="#mare-poveste-breakfast" class="zoom"><img src="img/poveste/cerc-breakfast.webp" alt="Sketchbook plate with breakfast"></a></li>
+              <li><span>dinner,</span><a href="#mare-poveste-dinner" class="zoom"><img src="img/poveste/cerc-dinner.webp" alt="Sketchbook plate with dinner"></a></li>
+              <li><span>… &amp; bento!</span><a href="#mare-poveste-bento-pizza" class="zoom"><img src="img/poveste/cerc-bento-pizza.webp" alt="Sketchbook bento box with pizza"></a><small>(yes, even pizza)</small></li>
+            </ul>
+            <div class="poveste-text">
+              <ol class="cronologie">
+                <li><strong>5 years old</strong> I drew «Food Food» page by page: sushi, desserts, fast food, breakfast, dinner and bento, with a little character sitting on one of the plates. I just didn't have the skill to build it yet.</li>
+                <li><strong>Somewhere along the way</strong> I lost the sketchbook, so the sushi platter on the last page stayed half-drawn.</li>
+                <li><strong>8 years old</strong> Miniatures became my hobby. I started making tiny things, one detail at a time.</li>
+                <li><strong>16</strong> I built the cake shop from memory: the first half of «Food Food» and my very first diorama. Every Sanrio character in it is handmade.</li>
+                <li><strong>Moving house</strong> I found the sketchbook again, with the sushi page still waiting to be finished.</li>
+                <li><strong>18–19</strong> Twelve months of work: the sushi shop, the other half of «Food Food». Hello Kitty, Cinnamoroll at the till, lights that really turn on and tiny food you can hold between two fingers.</li>
+                <li><strong>Today</strong> That last page is finally finished. Literally.</li>
+              </ol>
+            </div>
+            <div class="poveste-poze">
+              <a href="#mare-poveste-sushi-pag-incompleta" class="zoom mare"><img src="img/poveste/cerc-sushi-pag-incompleta.webp" alt="The last sketchbook page: an unfinished sushi platter"></a>
+              <svg class="sageata" viewBox="0 0 100 80" aria-hidden="true">
+                <path d="M4 22 C45 8, 82 22, 78 72 M78 72 L67 61 M78 72 L88 60"/>
+              </svg>
+              <a href="#mare-poveste-mancare" class="zoom azi"><img src="img/sushi/mancare.jpg" alt="The finished miniature sushi and bento boxes held between two fingers"></a>
+            </div>
+          </div>
+        </div>
+        <a href="#inchis" class="inchide" title="Close"><span aria-hidden="true">×</span><span class="doar-cititor">Close</span></a>
+      </section>
+
+      <!-- lightbox-uri -->
+      <div id="mare-poveste-magazinul" class="lightbox">
+        <a href="#povestea" class="lightbox-fundal" aria-label="Back to the story"></a>
+        <figure class="lightbox-rama">
+          <img src="img/poveste/magazinul.jpg" alt="Sketchbook page: the Hello Kitty restaurant, drawn at five">
+          <a href="#povestea" class="inchide" title="Back to the story"><span aria-hidden="true">×</span><span class="doar-cititor">Close</span></a>
+        </figure>
+      </div>
+      <div id="mare-poveste-bento-pizza" class="lightbox">
+        <a href="#povestea" class="lightbox-fundal" aria-label="Back to the story"></a>
+        <figure class="lightbox-rama">
+          <img src="img/poveste/bento-pizza.jpg" alt="Sketchbook page: pizza in a bento box">
+          <a href="#povestea" class="inchide" title="Back to the story"><span aria-hidden="true">×</span><span class="doar-cititor">Close</span></a>
+        </figure>
+      </div>
+      <div id="mare-poveste-breakfast" class="lightbox">
+        <a href="#povestea" class="lightbox-fundal" aria-label="Back to the story"></a>
+        <figure class="lightbox-rama">
+          <img src="img/poveste/breakfast.jpg" alt="Sketchbook page: breakfast plate">
+          <a href="#povestea" class="inchide" title="Back to the story"><span aria-hidden="true">×</span><span class="doar-cititor">Close</span></a>
+        </figure>
+      </div>
+      <div id="mare-poveste-fastfood" class="lightbox">
+        <a href="#povestea" class="lightbox-fundal" aria-label="Back to the story"></a>
+        <figure class="lightbox-rama">
+          <img src="img/poveste/fastfood.jpg" alt="Sketchbook page: fast food plate">
+          <a href="#povestea" class="inchide" title="Back to the story"><span aria-hidden="true">×</span><span class="doar-cititor">Close</span></a>
+        </figure>
+      </div>
+      <div id="mare-poveste-dinner" class="lightbox">
+        <a href="#povestea" class="lightbox-fundal" aria-label="Back to the story"></a>
+        <figure class="lightbox-rama">
+          <img src="img/poveste/dinner.jpg" alt="Sketchbook page: dinner plate">
+          <a href="#povestea" class="inchide" title="Back to the story"><span aria-hidden="true">×</span><span class="doar-cititor">Close</span></a>
+        </figure>
+      </div>
+      <div id="mare-poveste-desert1" class="lightbox">
+        <a href="#povestea" class="lightbox-fundal" aria-label="Back to the story"></a>
+        <figure class="lightbox-rama">
+          <img src="img/poveste/desert1.jpg" alt="Sketchbook page: desserts">
+          <a href="#povestea" class="inchide" title="Back to the story"><span aria-hidden="true">×</span><span class="doar-cititor">Close</span></a>
+        </figure>
+      </div>
+     <div id="mare-poveste-sushi-pag-incompleta" class="lightbox">
+        <a href="#povestea" class="lightbox-fundal" aria-label="Back to the story"></a>
+        <figure class="lightbox-rama">
+          <img src="img/poveste/sushi-pag-incompleta.jpg" alt="The last sketchbook page: an unfinished sushi platter">
+          <a href="#povestea" class="inchide" title="Back to the story"><span aria-hidden="true">×</span><span class="doar-cititor">Close</span></a>
+        </figure>
+      </div>
+
+      <div id="mare-poveste-mancare" class="lightbox">
+        <a href="#povestea" class="lightbox-fundal" aria-label="Back to the story"></a>
+        <figure class="lightbox-rama">
+          <img src="img/sushi/mancare.jpg" alt="The finished miniature sushi and bento boxes held between two fingers">
+          <a href="#povestea" class="inchide" title="Back to the story"><span aria-hidden="true">×</span><span class="doar-cititor">Close</span></a>
+        </figure>
+      </div>
+      <div id="mare-cake-dulciuri" class="lightbox">
+        <a href="#inchis" class="lightbox-fundal" aria-label="Close"></a>
+        <figure class="lightbox-rama">
+          <img src="img/cake/dulciuri.jpg" alt="All the tiny handmade treats and Sanrio characters lined up on a tray">
+          <a href="#inchis" class="inchide" title="Close"><span aria-hidden="true">×</span><span class="doar-cititor">Close</span></a>
+        </figure>
+      </div>
+      <div id="mare-burrow-welcome" class="lightbox">
+        <a href="#inchis" class="lightbox-fundal" aria-label="Close"></a>
+        <figure class="lightbox-rama">
+          <img src="img/burrow/welcome.jpg" alt="The little wooden welcome sign at the entrance of the burrow">
+          <a href="#inchis" class="inchide" title="Close"><span aria-hidden="true">×</span><span class="doar-cititor">Close</span></a>
+        </figure>
+      </div>
+      <div id="mare-burrow-personajele" class="lightbox">
+        <a href="#inchis" class="lightbox-fundal" aria-label="Close"></a>
+        <figure class="lightbox-rama">
+          <img src="img/burrow/personajele.jpg" alt="The residents of the burrow: bunnies and cats around a crystal ball and a cauldron">
+          <a href="#inchis" class="inchide" title="Close"><span aria-hidden="true">×</span><span class="doar-cititor">Close</span></a>
+        </figure>
+      </div>
+      <div id="mare-burrow-act1" class="lightbox">
+        <a href="#inchis" class="lightbox-fundal" aria-label="Close"></a>
+        <figure class="lightbox-rama">
+          <img src="img/burrow/act1.jpg" alt="A cat reading a book on a checkered blanket, next to a black cat with a broom">
+          <a href="#inchis" class="inchide" title="Close"><span aria-hidden="true">×</span><span class="doar-cititor">Close</span></a>
+        </figure>
+      </div>
+      <div id="mare-burrow-the-shelf" class="lightbox">
+        <a href="#inchis" class="lightbox-fundal" aria-label="Close"></a>
+        <figure class="lightbox-rama">
+          <img src="img/burrow/the-shelf.jpg" alt="The shelf full of potion bottles, crystals and tiny books">
+          <a href="#inchis" class="inchide" title="Close"><span aria-hidden="true">×</span><span class="doar-cititor">Close</span></a>
+        </figure>
+      </div>
+      <div id="mare-burrow-act2" class="lightbox">
+        <a href="#inchis" class="lightbox-fundal" aria-label="Close"></a>
+        <figure class="lightbox-rama">
+          <img src="img/burrow/act2.jpg" alt="A witch cat brewing a potion in the cauldron">
+          <a href="#inchis" class="inchide" title="Close"><span aria-hidden="true">×</span><span class="doar-cititor">Close</span></a>
+        </figure>
+      </div>
+      <div id="mare-burrow-mushy" class="lightbox">
+        <a href="#inchis" class="lightbox-fundal" aria-label="Close"></a>
+        <figure class="lightbox-rama">
+          <img src="img/burrow/mushy.jpg" alt="Mushy, the little bunny with a mushroom hat">
+          <a href="#inchis" class="inchide" title="Close"><span aria-hidden="true">×</span><span class="doar-cititor">Close</span></a>
+        </figure>
+      </div>
+      <div id="mare-burrow-cosy" class="lightbox">
+        <a href="#inchis" class="lightbox-fundal" aria-label="Close"></a>
+        <figure class="lightbox-rama">
+          <img src="img/burrow/cosy.jpg" alt="A cozy corner of the burrow with shelves, a ladder and big toadstools">
+          <a href="#inchis" class="inchide" title="Close"><span aria-hidden="true">×</span><span class="doar-cititor">Close</span></a>
+        </figure>
+      </div>
+      <div id="mare-sushi-principala" class="lightbox">
+        <a href="#inchis" class="lightbox-fundal" aria-label="Close"></a>
+        <figure class="lightbox-rama">
+          <img src="img/sushi/principala.jpg" alt="Hello Kitty's Sushi and Bento Shop miniature diorama, seen from outside">
+          <a href="#inchis" class="inchide" title="Close"><span aria-hidden="true">×</span><span class="doar-cititor">Close</span></a>
+        </figure>
+      </div>
+      <div id="mare-sushi-mancare" class="lightbox">
+        <a href="#inchis" class="lightbox-fundal" aria-label="Close"></a>
+        <figure class="lightbox-rama">
+          <img src="img/sushi/mancare.jpg" alt="Miniature sushi and bento boxes held between two fingers">
+          <a href="#inchis" class="inchide" title="Close"><span aria-hidden="true">×</span><span class="doar-cititor">Close</span></a>
+        </figure>
+      </div>
+      <div id="mare-sushi-bucatarie2" class="lightbox">
+        <a href="#inchis" class="lightbox-fundal" aria-label="Close"></a>
+        <figure class="lightbox-rama">
+          <img src="img/sushi/bucatarie2.jpg" alt="Hello Kitty preparing sushi in the kitchen">
+          <a href="#inchis" class="inchide" title="Close"><span aria-hidden="true">×</span><span class="doar-cititor">Close</span></a>
+        </figure>
+      </div>
+      <div id="mare-sushi-interior" class="lightbox">
+        <a href="#inchis" class="lightbox-fundal" aria-label="Close"></a>
+        <figure class="lightbox-rama">
+          <img src="img/sushi/interior.jpg" alt="The shop interior seen from above">
+          <a href="#inchis" class="inchide" title="Close"><span aria-hidden="true">×</span><span class="doar-cititor">Close</span></a>
+        </figure>
+      </div>
+      <div id="mare-sushi-cinna" class="lightbox">
+        <a href="#inchis" class="lightbox-fundal" aria-label="Close"></a>
+        <figure class="lightbox-rama">
+          <img src="img/sushi/cinna.jpg" alt="Cinnamoroll at the cash register">
+          <a href="#inchis" class="inchide" title="Close"><span aria-hidden="true">×</span><span class="doar-cititor">Close</span></a>
+        </figure>
+      </div>
+      <div id="mare-burrow-principala" class="lightbox">
+        <a href="#inchis" class="lightbox-fundal" aria-label="Close"></a>
+        <figure class="lightbox-rama">
+          <img src="img/burrow/principala.jpg" alt="The Magic Burrow: a mossy arch with potion shelves, toadstools, a bunny and an owl">
+          <a href="#inchis" class="inchide" title="Close"><span aria-hidden="true">×</span><span class="doar-cititor">Close</span></a>
+        </figure>
+      </div>
+      <div id="mare-robo-1" class="lightbox">
+        <a href="#inchis" class="lightbox-fundal" aria-label="Close"></a>
+        <figure class="lightbox-rama">
+          <img src="img/planuri/robo-1.jpg" alt="Sketch of the monitor apartment: attic, family rooms and living room">
+          <a href="#inchis" class="inchide" title="Close"><span aria-hidden="true">×</span><span class="doar-cititor">Close</span></a>
+        </figure>
+      </div>
+      <div id="mare-robo-3" class="lightbox">
+        <a href="#inchis" class="lightbox-fundal" aria-label="Close"></a>
+        <figure class="lightbox-rama">
+          <img src="img/planuri/robo-3.jpg" alt="Sketch of the family rooms and the cozy corner">
+          <a href="#inchis" class="inchide" title="Close"><span aria-hidden="true">×</span><span class="doar-cititor">Close</span></a>
+        </figure>
+      </div>
+      <div id="mare-robo-2" class="lightbox">
+        <a href="#inchis" class="lightbox-fundal" aria-label="Close"></a>
+        <figure class="lightbox-rama">
+          <img src="img/planuri/robo-2.jpg" alt="Sketch of the living room, the charging room and the attic">
+          <a href="#inchis" class="inchide" title="Close"><span aria-hidden="true">×</span><span class="doar-cititor">Close</span></a>
+        </figure>
+      </div>
+      <div id="mare-tv-1" class="lightbox">
+        <a href="#inchis" class="lightbox-fundal" aria-label="Close"></a>
+        <figure class="lightbox-rama">
+          <img src="img/planuri/tv-1.jpg" alt="Sketch of the city inside the TV and its shops">
+          <a href="#inchis" class="inchide" title="Close"><span aria-hidden="true">×</span><span class="doar-cititor">Close</span></a>
+        </figure>
+      </div>
+      <div id="mare-tv-3" class="lightbox">
+        <a href="#inchis" class="lightbox-fundal" aria-label="Close"></a>
+        <figure class="lightbox-rama">
+          <img src="img/planuri/tv-3.jpg" alt="Sketch of the teleporter and the city">
+          <a href="#inchis" class="inchide" title="Close"><span aria-hidden="true">×</span><span class="doar-cititor">Close</span></a>
+        </figure>
+      </div>
+      <div id="mare-tv-2" class="lightbox">
+        <a href="#inchis" class="lightbox-fundal" aria-label="Close"></a>
+        <figure class="lightbox-rama">
+          <img src="img/planuri/tv-2.jpg" alt="Sketches of the inside of the TV">
+          <a href="#inchis" class="inchide" title="Close"><span aria-hidden="true">×</span><span class="doar-cititor">Close</span></a>
+        </figure>
+      </div>
+      <div id="mare-wm-1" class="lightbox">
+        <a href="#inchis" class="lightbox-fundal" aria-label="Close"></a>
+        <figure class="lightbox-rama">
+          <img src="img/planuri/wm-1.jpg" alt="First sketch of the magic washing machine">
+          <a href="#inchis" class="inchide" title="Close"><span aria-hidden="true">×</span><span class="doar-cititor">Close</span></a>
+        </figure>
+      </div>
+      <div id="mare-wm-3" class="lightbox">
+        <a href="#inchis" class="lightbox-fundal" aria-label="Close"></a>
+        <figure class="lightbox-rama">
+          <img src="img/planuri/wm-3.jpg" alt="Sketches of the sock house and the lint monsters">
+          <a href="#inchis" class="inchide" title="Close"><span aria-hidden="true">×</span><span class="doar-cititor">Close</span></a>
+        </figure>
+      </div>
+      <div id="mare-wm-2" class="lightbox">
+        <a href="#inchis" class="lightbox-fundal" aria-label="Close"></a>
+        <figure class="lightbox-rama">
+          <img src="img/planuri/wm-2.jpg" alt="Sketch of the drum and the detergent monster">
+          <a href="#inchis" class="inchide" title="Close"><span aria-hidden="true">×</span><span class="doar-cititor">Close</span></a>
+        </figure>
+      </div>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 miniieca &middot; <a href="https://www.youtube.com/@miniieca" target="_blank" rel="noopener">YouTube</a></p>
+    </footer>
+
+  </body>
+
+</html>

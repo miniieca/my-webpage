@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+
+    <meta charset="utf-8">
+    <meta name="robots" content="noindex">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>miniieca - Merch</title>
+    <meta name="author" content="Eca">
+    <meta name="description" content="miniieca: a miniiverse of handmade dioramas and miniatures">
+    <meta name="keywords" content="miniatures, dioramas, creativity, crafts">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BioRhyme:wght@200..800&amp;family=Cherry+Bomb+One&amp;family=Caprasimo&amp;family=Shrikhand&amp;display=swap">
+    <link rel="stylesheet" href="https://use.typekit.net/ypb1xny.css">
+
+    <link rel="stylesheet" href="css/comun.css">
+    <link rel="stylesheet" href="css/merch.css">
+    <link rel="icon" type="image/png" href="img/favicon.png">
+
+    <script src="js/lang.js" defer></script>
+    <script src="js/miscare.js" defer></script>
+    <script src="js/merch.js" defer></script>
+
+  </head>
+
+  <body>
+
+    <video id="fundal" autoplay muted loop playsinline poster="img/fundal.jpg">
+      <source src="media/fundal.mp4" type="video/mp4">
+    </video>
+
+    <header>
+      <input type="checkbox" id="meniu-toggle">
+      <label for="meniu-toggle">
+        <svg class="icon-casa" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 11 L12 3 L21 11"/>
+          <path d="M5 9.5 V20 H19 V9.5"/>
+          <path d="M10 20 V14 H14 V20"/>
+        </svg>
+        <span class="doar-cititor">Menu</span>
+      </label>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="diorame.html">Dioramas</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+          <li><a href="merch.html">Merch</a></li>
+        </ul>
+      </nav>
+      <div class="butoane-sus">
+        <button type="button" id="buton-miscare"><span class="opreste">Pause motion</span><span class="porneste">Play motion</span></button>
+        <button type="button" id="buton-limba" title="Change language"><span class="limba-en">EN</span> / <span class="limba-ro">RO</span></button>
+      </div>
+    </header>
+
+    <main>
+
+      <div class="shop-sus">
+        <h1>The miniishop</h1>
+        <div class="iconite-shop">
+          <a class="icon-shop" href="cos.html" title="Cart">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 8 H19 L18 20 H6 Z"/>
+              <path d="M9 10 V7 C9 5 10.3 3.5 12 3.5 C13.7 3.5 15 5 15 7 V10"/>
+            </svg>
+            <span class="doar-cititor">Cart</span>
+            <span id="cos-numar">0</span>
+          </a>
+        </div>
+      </div>
+      <p class="shop-intro">Tiny treasures from the miniiverse. This is a demo shop for a university project: nothing is really sold.</p>
+
+      <section id="generice">
+        <h2>Everyday minii things</h2>
+        <div class="grila-produse">
+          <article class="produs" data-pret="10">
+            <div class="poza-produs doua-poze cadru-transparent" tabindex="0">
+              <img class="fundal-transparent" style="--culoare: rgba(222, 206, 255, 0.72)" src="img/merch/minii-charm.webp" alt="Bag charm with two chains of colourful beads, a red mushroom, a turquoise star and a purple peach">
+              <img class="fundal-simplu" style="--culoare: rgba(0, 0, 0, 0.5)" src="img/merch/minii-charm-aranjat.webp" alt="The bag charm laid down with its two chains curved to the left">
+            </div>
+            <h3>minii charm</h3>
+          </article>
+          <article class="produs" data-pret="8">
+            <div class="poza-produs variante cadru-transparent">
+              <img class="activa" src="img/merch/octopus-real.jpg" alt="A small and a big blue octopus on a table">
+              <img class="fundal-simplu" style="--culoare: rgba(0, 0, 0, 0.5)" src="img/merch/octopus-big.webp" alt="Big blue octopus charm">
+              <img class="fundal-simplu" style="--culoare: rgba(0, 0, 0, 0.5)" src="img/merch/octopus-small.webp" alt="Small blue octopus collectible">
+            </div>
+            <h3>Mini octopus</h3>
+            <fieldset class="alegere">
+              <legend class="doar-cititor">Charm or collectible</legend>
+              <label><input type="radio" name="caracatita" value="charm" data-poza="1" data-pret="8"> charm</label>
+              <label><input type="radio" name="caracatita" value="collectible" data-poza="2" data-pret="5"> collectible</label>
+            </fieldset>
+          </article>
+          <article class="produs" data-pret="18">
+            <div class="poza-produs variante cu-hover cadru-transparent" tabindex="0">
+              <img class="activa fundal-simplu" style="--culoare: rgba(0, 0, 0, 0.5)" src="img/merch/solar.webp" alt="Tiny solar system: coloured planets on a silver wire spiral">
+              <img class="fundal-simplu" style="--culoare: rgba(0, 0, 0, 0.5)" src="img/merch/solar.webp" alt="The solar system as a pendant">
+              <img class="fundal-simplu" style="--culoare: rgba(0, 0, 0, 0.5)" src="img/merch/solar-keychain.webp" alt="The solar system without the necklace">
+              <img class="la-hover" src="img/merch/solar-real.jpg" alt="The solar system necklace on denim">
+            </div>
+            <h3>Mini solar system</h3>
+            <fieldset class="alegere">
+              <legend class="doar-cititor">Choose pendant or keychain</legend>
+              <label><input type="radio" name="sistem" value="pendant" data-poza="1"> pendant</label>
+              <label><input type="radio" name="sistem" value="keychain" data-poza="2"> keychain</label>
+            </fieldset>
+          </article>
+          <article class="produs" data-pret="8">
+            <div class="poza-produs doua-poze cadru-transparent" tabindex="0">
+              <img src="img/merch/hamster-desk.jpg" alt="The felt hamster on a wooden desk">
+              <img class="fundal-simplu" style="--culoare: rgba(0, 0, 0, 0.5)" src="img/merch/hamster.webp" alt="Small yellow felt hamster with round ears and a stitched smile">
+            </div>
+            <h3>Pocket hamster</h3>
+          </article>
+          <article class="produs" data-pret="8">
+            <div class="poza-produs variante cadru-transparent">
+              <img class="activa fundal-simplu" style="--culoare: rgba(0, 0, 0, 0.5)" src="img/merch/magnets.webp" alt="Orange and pink mushroom magnets with smiling faces">
+              <img class="fundal-simplu" style="--culoare: rgba(0, 0, 0, 0.5)" src="img/merch/magnets-pink.webp" alt="Five pink mushroom magnets">
+              <img class="fundal-simplu" style="--culoare: rgba(0, 0, 0, 0.5)" src="img/merch/magnets-orange.webp" alt="Five orange mushroom magnets">
+            </div>
+            <h3>Mushroom fridge magnets</h3>
+            <fieldset class="alegere">
+              <legend class="doar-cititor">Choose a colour</legend>
+              <label><input type="radio" name="magnet-culoare" value="mix" checked data-poza="0"> mix</label>
+              <label><input type="radio" name="magnet-culoare" value="pink" data-poza="1"> pink</label>
+              <label><input type="radio" name="magnet-culoare" value="orange" data-poza="2"> orange</label>
+            </fieldset>
+            <fieldset class="alegere">
+              <legend class="doar-cititor">How many</legend>
+              <label><input type="radio" name="magnet-bucati" value="5 pcs" data-pret="8" checked> 5 pcs</label>
+              <label><input type="radio" name="magnet-bucati" value="10 pcs" data-pret="14"> 10 pcs</label>
+            </fieldset>
+          </article>
+          <article class="produs" data-pret="5">
+            <div class="poza-produs variante cadru-transparent">
+              <img class="activa" src="img/merch/ducks-real.jpg" alt="All the tiny ducks together: yellow, grey and blue">
+              <img class="fundal-simplu" style="--culoare: rgba(0, 0, 0, 0.5)" src="img/merch/duck-yellow.webp" alt="Yellow duck charm">
+              <img class="fundal-simplu" style="--culoare: rgba(0, 0, 0, 0.5)" src="img/merch/duck-grey.webp" alt="Grey duck charm">
+              <img class="fundal-simplu" style="--culoare: rgba(0, 0, 0, 0.5)" src="img/merch/duck-blue.webp" alt="Blue duck charm">
+            </div>
+            <h3>Mini duck charm</h3>
+            <fieldset class="alegere">
+              <legend class="doar-cititor">Choose a colour</legend>
+              <label><input type="radio" name="rata" value="yellow" data-poza="1"> yellow</label>
+              <label><input type="radio" name="rata" value="grey" data-poza="2"> grey</label>
+              <label><input type="radio" name="rata" value="blue" data-poza="3"> blue</label>
+            </fieldset>
+          </article>
+          <article class="produs" data-pret="5">
+            <div class="poza-produs variante cadru-transparent">
+              <img class="activa" src="img/merch/marshmallow-real.jpg" alt="Three marshmallow charms photographed on a work table">
+              <img class="fundal-simplu" style="--culoare: rgba(0, 0, 0, 0.5)" src="img/merch/marsh-twist.webp" alt="The twisted marshmallow charm">
+              <img class="fundal-simplu" style="--culoare: rgba(0, 0, 0, 0.5)" src="img/merch/marsh-smore.webp" alt="The s'more marshmallow charm">
+            </div>
+            <h3>Mini marshmallow charm</h3>
+            <fieldset class="alegere">
+              <legend class="doar-cititor">Choose your charm</legend>
+              <label><input type="radio" name="marshmallow" value="twist" data-poza="1"> twist</label>
+              <label><input type="radio" name="marshmallow" value="s'more" data-poza="2"> s'more</label>
+            </fieldset>
+          </article>
+          <article class="produs" data-pret="10">
+            <div class="poza-produs doua-poze cadru-transparent" tabindex="0">
+              <img src="img/merch/sheep-real.jpg" alt="Real photo of the sheep charm">
+              <img class="fundal-simplu" style="--culoare: rgba(0, 0, 0, 0.5)" src="img/merch/sheep.webp" alt="Fluffy white sheep charm with an orange face">
+            </div>
+            <h3>Mini sheep charm</h3>
+          </article>
+          <article class="produs" data-pret="15">
+            <div class="poza-produs doua-poze" tabindex="0">
+              <img src="img/merch/box-real.jpg" alt="Small box shaped like a mushroom with a red spotted lid">
+              <img src="img/merch/box-open.jpg" alt="The mushroom box with its lid off">
+            </div>
+            <h3>Mushroom collectibles box</h3>
+          </article>
+          <article class="produs" data-pret="8">
+            <div class="poza-produs variante cadru-transparent">
+              <img class="activa" src="img/merch/pocket-mushroom-real.jpg" alt="The two pocket mushrooms photographed on orange fabric">
+              <img class="fundal-simplu" style="--culoare: rgba(0, 0, 0, 0.5)" src="img/merch/mushroom-chubby.webp" alt="The chubby felt mushroom">
+              <img class="fundal-simplu" style="--culoare: rgba(0, 0, 0, 0.5)" src="img/merch/mushroom-tall.webp" alt="The tall felt mushroom">
+            </div>
+            <h3>Mini pocket mushroom</h3>
+            <fieldset class="alegere">
+              <legend class="doar-cititor">Choose your mushroom</legend>
+              <label><input type="radio" name="ciuperca" value="chubby" data-poza="1"> chubby</label>
+              <label><input type="radio" name="ciuperca" value="tall" data-poza="2"> tall</label>
+            </fieldset>
+          </article>
+          <article class="produs" data-pret="15">
+            <div class="poza-produs variante cadru-transparent">
+              <img class="activa fundal-simplu" style="--culoare: rgba(0, 0, 0, 0.5)" src="img/merch/succulent.webp" alt="Three mini succulent pots: a white duck, a grey cat and a green frog">
+              <img class="fundal-simplu" style="--culoare: rgba(0, 0, 0, 0.5)" src="img/merch/succulent-duck.webp" alt="Duck shaped succulent pot">
+              <img class="fundal-simplu" style="--culoare: rgba(0, 0, 0, 0.5)" src="img/merch/succulent-cat.webp" alt="Cat shaped pot with a mini cactus">
+              <img class="fundal-simplu" style="--culoare: rgba(0, 0, 0, 0.5)" src="img/merch/succulent-frog.webp" alt="Frog shaped succulent pot">
+            </div>
+            <h3>Mini succulent pot</h3>
+            <fieldset class="alegere">
+              <legend class="doar-cititor">Choose your pot</legend>
+              <label><input type="radio" name="ghiveci" value="duck" data-poza="1"> duck</label>
+              <label><input type="radio" name="ghiveci" value="cat" data-poza="2"> cat</label>
+              <label><input type="radio" name="ghiveci" value="frog" data-poza="3"> frog</label>
+            </fieldset>
+          </article>
+          <article class="produs">
+            <div class="poza-produs coming-soon"></div>
+            <h3>A new minii thing</h3>
+          </article>
+        </div>
+      </section>
+
+      <section id="universuri">
+        <h2>Straight out of the dioramas</h2>
+
+        <section class="univers" id="cake">
+          <div class="univers-titlu">
+            <img loading="lazy" src="img/cake/principala.jpg" alt="The Cake Shop diorama">
+            <h3>Hello Kitty's Cake Shop</h3>
+          </div>
+          <div class="grila-produse grila-cake">
+            <article class="produs" data-pret="12">
+              <div class="poza-produs variante">
+                <img loading="lazy" class="activa fundal-cake" src="img/merch/cakes-plate.webp" alt="Two small pink clay cakes, one with cherries and one with tiers">
+                <img loading="lazy" class="fundal-cake" src="img/merch/cake-cherry-plate.webp" alt="The cherry cake">
+                <img loading="lazy" class="fundal-cake" src="img/merch/cake-tiered-plate.webp" alt="The tiered cake">
+              </div>
+              <h4>Mini party cake</h4>
+              <fieldset class="alegere">
+                <legend class="doar-cititor">Choose your cake</legend>
+                <label><input type="radio" name="tort" value="cherry" data-poza="1"> cherry</label>
+                <label><input type="radio" name="tort" value="tiered" data-poza="2"> tiered</label>
+              </fieldset>
+            </article>
+            <article class="produs" data-pret="8">
+              <div class="poza-produs variante">
+                <img loading="lazy" class="activa fundal-carouri" src="img/merch/slice-simple.webp" alt="One slice of clay cake with chocolate icing and cream">
+              </div>
+              <h4>Chocolate cake slice</h4>
+            </article>
+            <article class="produs" data-pret="10">
+              <div class="poza-produs variante">
+                <img loading="lazy" class="activa fundal-cake" src="img/merch/hearts-plate.webp" alt="Two heart shaped clay cakes, lilac and pink">
+                <img loading="lazy" class="fundal-cake" src="img/merch/heart-lilac-plate.webp" alt="The lilac heart cake">
+                <img loading="lazy" class="fundal-cake" src="img/merch/heart-pink-plate.webp" alt="The pink heart cake">
+              </div>
+              <h4>Heart cake</h4>
+              <fieldset class="alegere">
+                <legend class="doar-cititor">Choose a colour</legend>
+                <label><input type="radio" name="inima" value="lilac" data-poza="1"> lilac</label>
+                <label><input type="radio" name="inima" value="pink" data-poza="2"> pink</label>
+              </fieldset>
+            </article>
+            <article class="produs" data-pret="4">
+              <div class="poza-produs variante">
+                <img loading="lazy" class="activa fundal-simplu" style="--culoare: #ffe2ec" src="img/merch/donuts-simple.webp" alt="Many tiny clay donuts with different icing">
+              </div>
+              <h4>Surprise donut</h4>
+              <fieldset class="alegere">
+                <legend class="doar-cititor">Choose how you want it</legend>
+                <label><input type="radio" name="gogoasa" value="collectible"> collectible</label>
+                <label><input type="radio" name="gogoasa" value="bracelet charm"> bracelet charm</label>
+              </fieldset>
+            </article>
+          </div>
+        </section>
+
+        <section class="univers" id="burrow">
+          <div class="univers-titlu">
+            <img loading="lazy" src="img/burrow/personajele.jpg" alt="The residents of the Magic Burrow">
+            <h3>The Magic Burrow</h3>
+          </div>
+          <div class="grila-produse grila-burrow">
+            <article class="produs" data-pret="30">
+              <div class="poza-produs doua-poze" tabindex="0">
+                <img loading="lazy" class="fundal-burrow" src="img/merch/mushy.webp" alt="White felt bunny with pink ears and a red mushroom hat">
+                <img loading="lazy" src="img/merch/mushy-burrow.jpg" alt="Mushy sitting on a giant mushroom in the Magic Burrow">
+              </div>
+              <h4>Mushy mini clone</h4>
+            </article>
+            <article class="produs" data-pret="30">
+              <div class="poza-produs doua-poze" tabindex="0">
+                <img loading="lazy" class="fundal-burrow" src="img/merch/gingerbread.webp" alt="Orange felt cat with green eyes and a purple cape">
+                <img loading="lazy" src="img/merch/gingerbread-burrow.jpg" alt="Gingerbread next to a white pillow and a cauldron in the Magic Burrow">
+              </div>
+              <h4>Gingerbread mini clone</h4>
+            </article>
+            <article class="produs" data-pret="30">
+              <div class="poza-produs doua-poze" tabindex="0">
+                <img loading="lazy" class="fundal-burrow" src="img/merch/bunny.webp" alt="White felt bunny in a black cloak holding a wand">
+                <img loading="lazy" src="img/merch/bunny-burrow.jpg" alt="The Wise Bunny reading a spell book in the Magic Burrow">
+              </div>
+              <h4>The Wise Bunny mini clone</h4>
+            </article>
+            <article class="produs">
+              <div class="poza-produs doua-poze sold-out" tabindex="0">
+                <img loading="lazy" class="fundal-burrow" src="img/merch/venus.webp" alt="Black felt cat with a purple wizard hat and a starry cape">
+                <img loading="lazy" src="img/merch/venus-burrow.jpg" alt="Venus stirring a cauldron in the Magic Burrow">
+              </div>
+              <h4>Venus mini clone</h4>
+            </article>
+            <article class="produs" data-pret="25">
+              <div class="poza-produs doua-poze" tabindex="0">
+                <img loading="lazy" src="img/merch/rat-cinematic.jpg" alt="Tiny grey felt rat peeking out from under a white mushroom">
+                <img loading="lazy" src="img/merch/rat-palm.jpg" alt="The tiny felt rat sitting on a hand">
+              </div>
+              <h4>Little Rat mini clone</h4>
+            </article>
+            <article class="produs" data-pret="35">
+              <div class="poza-produs doua-poze" tabindex="0">
+                <img loading="lazy" class="fundal-burrow" src="img/merch/owl.webp" alt="Small felt owl with a white belly, brown feathers and an orange beak">
+                <img loading="lazy" src="img/merch/owl-burrow.jpg" alt="The owl standing on a mushroom cap in the Magic Burrow">
+              </div>
+              <h4>Owl mini clone</h4>
+            </article>
+            <article class="produs" data-pret="30">
+              <div class="poza-produs galerie">
+                <img loading="lazy" class="activa" src="img/merch/portals-cover.jpg" alt="The Portals book held between two fingers in front of the Magic Burrow">
+                <img loading="lazy" src="img/merch/portals-pages.jpg" alt="The book open on moss, with two drawn portals">
+                <img loading="lazy" src="img/merch/portals-map.jpg" alt="The book open at a map of the known portals">
+              </div>
+              <h4>“Portals” collectible book</h4>
+            </article>
+            <article class="produs" data-pret="30">
+              <div class="poza-produs galerie">
+                <img loading="lazy" class="activa" src="img/merch/future-cover.jpg" alt="The Future Telling Ways book held between two fingers in front of the Magic Burrow">
+                <img loading="lazy" src="img/merch/future-astrology.jpg" alt="The book open at the astrology chapter, with a hand-drawn zodiac wheel">
+              </div>
+              <h4>“Future Telling Ways” collectible book</h4>
+            </article>
+            <article class="produs" data-pret="35">
+              <div class="poza-produs doua-poze" tabindex="0">
+                <img loading="lazy" class="fundal-burrow" src="img/merch/frog.webp" alt="Wizard frog in a purple starry cape and hat, an incense holder">
+                <img loading="lazy" src="img/merch/frog-real.jpg" alt="The wizard frog on the work desk">
+              </div>
+              <h4>Wizard frog incense holder</h4>
+            </article>
+            <article class="produs" data-pret="20">
+              <div class="poza-produs doua-poze cadru-transparent" tabindex="0">
+                <img loading="lazy" class="fundal-simplu" style="--culoare: rgba(0, 0, 0, 0.5)" src="img/merch/jewelry.webp" alt="Mushroom earrings and a bead necklace with a mushroom pendant">
+                <img loading="lazy" src="img/merch/jewelry-real.jpg" alt="The mushroom jewelry set held in a hand">
+              </div>
+              <h4>Mushroom jewelry set</h4>
+            </article>
+            <article class="produs">
+              <div class="poza-produs coming-soon"></div>
+              <h4>A new mini clone</h4>
+            </article>
+            <article class="produs">
+              <div class="poza-produs coming-soon"></div>
+              <h4>A new burrow treasure</h4>
+            </article>
+          </div>
+        </section>
+
+        <section class="univers" id="sushi">
+          <div class="univers-titlu">
+            <img loading="lazy" src="img/sushi/principala.jpg" alt="The Sushi &amp; Bento Shop diorama">
+            <h3>Hello Kitty's Sushi &amp; Bento Shop</h3>
+          </div>
+          <div class="grila-produse grila-sushi">
+            <article class="produs" data-pret="25">
+              <div class="poza-produs doua-poze cadru-transparent" tabindex="0">
+                <img loading="lazy" class="fundal-simplu" style="--culoare: rgba(0, 0, 0, 0.5)" src="img/merch/shrimps-bag.webp" alt="Tiny blue and orange snack bag labelled Shrimps, with a window showing miniature shrimps">
+                <img loading="lazy" src="img/merch/shrimps-bag-real.jpg" alt="The tiny bag held with tweezers in front of a real shrimp, which is much bigger">
+              </div>
+              <h4>Shrimps bag mini clone</h4>
+            </article>
+            <article class="produs" data-pret="18">
+              <div class="poza-produs doua-poze cadru-transparent" tabindex="0">
+                <img loading="lazy" class="fundal-simplu" style="--culoare: rgba(0, 0, 0, 0.5)" src="img/merch/lucky-cat.webp" alt="White lucky cat with a red collar, a raised paw and a golden coin">
+                <img loading="lazy" src="img/merch/lucky-cat-shop.jpg" alt="The lucky cat on the counter of the sushi shop, next to the bento boxes">
+              </div>
+              <h4>Lucky cat mini clone</h4>
+            </article>
+            <article class="produs" data-pret="25">
+              <div class="poza-produs doua-poze cadru-transparent" tabindex="0">
+                <img loading="lazy" class="fundal-simplu" style="--culoare: rgba(0, 0, 0, 0.5)" src="img/merch/chirashi.webp" alt="Tiny chirashi bowl with salmon, tuna, avocado and shrimp">
+                <img loading="lazy" src="img/merch/chirashi-real.jpg" alt="The chirashi bowl next to the tiny bento boxes">
+              </div>
+              <h4>Mini chirashi bowl</h4>
+            </article>
+            <article class="produs">
+              <div class="poza-produs coming-soon"></div>
+              <h4>A new mini clone</h4>
+            </article>
+            <article class="produs produs-mare" data-pret="35" data-nume="Bento from the photo">
+              <div class="poza-produs variante cu-hover cadru-transparent" tabindex="0">
+                <img loading="lazy" class="activa" src="img/merch/bento-set.jpg" alt="Tiny bento boxes and a chirashi bowl, one box held between two fingers">
+                <img loading="lazy" class="fundal-inchis" style="--culoare: rgba(70, 36, 170, 0.5)" src="img/merch/bento-nigiri.webp" alt="Bento box with nigiri and maki rolls">
+                <img loading="lazy" class="fundal-inchis" style="--culoare: rgba(70, 36, 170, 0.5)" src="img/merch/bento-onigiri.webp" alt="Bento box with a smiling onigiri">
+                <img loading="lazy" class="fundal-inchis" style="--culoare: rgba(70, 36, 170, 0.5)" src="img/merch/bento-tempura.webp" alt="Bento box with shrimp tempura, octopus sausages and eggs">
+                <img loading="lazy" class="la-hover" src="img/bento/choose.svg" alt="The bento game: two tiny bento boxes on the counter of the sushi shop">
+              </div>
+              <div class="produs-mare-text">
+                <h4>Customize your bento!</h4>
+                <p>Fill your own tiny bento box, then choose what it becomes:</p>
+                <ul class="optiuni">
+                  <li>magnet</li>
+                  <li>keychain</li>
+                  <li>pin</li>
+                </ul>
+                <a class="buton-bento" href="bento.html">Fill your bento</a>
+                <fieldset class="alegere">
+                  <legend>Or order this exact bento:</legend>
+                  <label><input type="radio" name="bento" value="sushi" data-poza="1"> sushi</label>
+                  <label><input type="radio" name="bento" value="crazy mix" data-poza="2"> crazy mix</label>
+                  <label><input type="radio" name="bento" value="protein bento" data-poza="3"> protein bento</label>
+                </fieldset>
+              </div>
+            </article>
+          </div>
+        </section>
+      </section>
+
+    </main>
+
+    <footer>
+      <p>&copy; 2026 miniieca &middot; <a href="https://www.youtube.com/@miniieca" target="_blank" rel="noopener">YouTube</a></p>
+    </footer>
+
+  </body>
+
+</html>

@@ -1,0 +1,293 @@
+{
+  "title": "Which miniiverse do you belong to?",
+  "order": ["cake", "burrow", "sushi", "robots", "monsters", "hub"],
+  "neighbours": [
+    { "worlds": ["cake", "sushi"], "text": "Both lay a beautiful table. In the Cake Shop it's for the company, in the Sushi Shop it's for the food." },
+    { "worlds": ["sushi", "hub"], "text": "Both love Japan. One found a quiet corner of it and stayed, the other is always changing trains." },
+    { "worlds": ["hub", "robots"], "text": "The Hub takes the break that the robots never take." },
+    { "worlds": ["robots", "monsters"], "text": "Both keep what other people throw away. The robots repair it, the monsters make friends with it." },
+    { "worlds": ["monsters", "burrow"], "text": "Both like strange things. The monsters live with them, the burrow studies them." },
+    { "worlds": ["burrow", "cake"], "text": "Both collect beautiful things. The burrow wants to know what they mean, the Cake Shop knows where to put them." }
+  ],
+  "scenes": [
+    {
+      "id": "wake", "time": "23:40", "place": "The craft table",
+      "text": "You fell asleep at your craft table. When you wake up, you're two centimetres tall. What do you do first?",
+      "answers": [
+        { "worlds": ["cake"], "near": "burrow", "text": "See if anyone else is here. I don't want to do this on my own." },
+        { "worlds": ["sushi"], "near": "hub", "text": "Nothing yet. I look around until it starts to make sense." },
+        { "worlds": ["monsters", "burrow"], "text": "Look under things. Something must be going on down here." },
+        { "worlds": ["hub", "robots"], "text": "Start walking. I'll figure things out on the way." }
+      ]
+    },
+    {
+      "id": "thing", "time": "23:55", "place": "The box of bits",
+      "text": "There's a box of bits on the table. You can only carry one thing. Which one?",
+      "answers": [
+        { "worlds": ["cake"], "near": "sushi", "thing": "ring", "text": "The ring. It looks like the most valuable thing in here, and I've got no tiny money.",
+          "fill": { "use": "I tell him the ring is cursed. He doesn't need to know it isn't.", "doors": "Which door do you knock on?", "door": "You knock." } },
+        { "worlds": ["burrow"], "near": "monsters", "thing": "tiny bottle", "text": "The tiny bottle. No label on it, but the liquid inside is shimmering.",
+          "fill": { "use": "I don't know what's in the bottle, but neither does he.", "doors": "Which door do you knock on?", "door": "You knock." } },
+        { "worlds": ["sushi"], "near": "cake", "thing": "torn note", "text": "The torn note. There's something mysterious written on it. Maybe it's a hint or something.",
+          "fill": { "use": "I wave the torn note at him and say it's an official document.", "doors": "Which door do you knock on?", "door": "You knock." } },
+        { "worlds": ["robots"], "near": "hub", "thing": "pocket watch", "text": "The stopped pocket watch. There's something very weird about it.",
+          "fill": { "use": "I swing the pocket watch until he falls asleep.", "doors": "Which door do you knock on?", "door": "You knock." } },
+        { "worlds": ["monsters"], "near": "robots", "thing": "needle", "text": "The needle. At this size it's a sword, in case I need a weapon.",
+          "fill": { "use": "At this size, the needle is a sword.", "doors": "Which door do you knock on?", "door": "You knock." } },
+        { "worlds": ["hub"], "near": "robots", "thing": "key", "text": "The key. There must be a door around here somewhere.",
+          "fill": { "use": "The key is as big as a bat, so I use it like one.", "doors": "You still have the key. Which door do you unlock?", "door": "You take out your key." } }
+      ]
+    },
+    {
+      "id": "house", "time": "00:20", "place": "The unfinished house",
+      "text": "Behind the paint pots there's a little unfinished house, with three walls and half a roof. It's your shelter for tonight. What's the first thing you do?",
+      "answers": [
+        { "worlds": ["cake"], "near": "sushi", "text": "Move things around until it feels like mine." },
+        { "worlds": ["burrow"], "near": "cake", "text": "Look at all the tiny things inside." },
+        { "worlds": ["sushi", "monsters"], "text": "I leave it as it is. I'm just glad to have shelter, even with half a roof." },
+        { "worlds": ["robots"], "near": "monsters", "text": "Close the gap in the wall. I won't sleep otherwise." },
+        { "worlds": ["hub"], "near": "sushi", "text": "Nothing, I don't care much about it. I won't stay here unless I really need to." }
+      ]
+    },
+    {
+      "id": "dark", "time": "01:05", "place": "Lights out",
+      "text": "The desk lamp goes out, and the miniature god stops time just for you. Take as many hours as you like, but there's one rule: if you go exploring, time starts again. What do you do first?",
+      "answers": [
+        { "worlds": ["cake", "sushi"], "text": "I eat the food “big me” left here. I can eat as much as I want, because giant food feels infinite to mini me. I was really hungry." },
+        { "worlds": ["burrow"], "near": "cake", "text": "I read and explore as many topics as possible, researching, looking for purpose. I've always wanted to have enough time for that." },
+        { "worlds": ["robots"], "near": "hub", "text": "I finish all the tasks “big me” had and finally do all the projects I never had time for. Anything else can wait." },
+        { "worlds": ["monsters"], "near": "robots", "text": "I can't decide, I want to do everything, so the first thing would probably be grabbing some food while watching a movie while thinking about my tasks." },
+        { "worlds": ["hub"], "near": "robots", "text": "I enjoy my free time and relax, watching all the movies I've always wanted to see. I really needed a break." }
+      ]
+    },
+    {
+      "id": "advice", "time": "01:30", "place": "The pencil pot",
+      "text": "The moment you go exploring, time starts again and the desk lamp comes back on. An old pencil looks you up and down and snaps: “You don't belong here. I can always tell.” What do you say?",
+      "answers": [
+        { "worlds": ["cake"], "near": "burrow", "text": "“Who are you, exactly?”" },
+        { "worlds": ["burrow"], "near": "monsters", "text": "“How can you tell?”" },
+        { "worlds": ["sushi", "monsters"], "text": "“Why are you so angry?”" },
+        { "worlds": ["robots"], "near": "monsters", "text": "“Well, that's obvious, but is it a problem?”" },
+        { "worlds": ["hub"], "near": "robots", "text": "“Don't worry, I'm only passing through.”" }
+      ]
+    },
+    {
+      "id": "border", "time": "01:50", "place": "Border control",
+      "text": "It turns out the pencil is only angry because “big you” keeps sharpening him. You're still laughing about it when a torch shines in your face. It's a snail in uniform, guarding the stairs to the shelf. He doesn't recognise you, so he decides you're an intruder and attacks you. What do you do?",
+      "answers": [
+        { "worlds": ["cake", "hub"], "text": "I run away from him and start climbing the shelf. How fast can a snail be?" },
+        { "worlds": ["burrow", "monsters"], "text": "I call some creatures I met on the way, and send them after him." },
+        { "worlds": ["sushi"], "near": "hub", "text": "I stay calm and try to find a solution." },
+        { "worlds": ["robots"], "near": "monsters", "text": "I confront him. {use}" }
+      ]
+    },
+    {
+      "id": "form", "time": "02:05", "place": "Form 2B",
+      "text": "You make it up to the shelf, and there's another snail, at a desk. This one recognises you: from up here, he sees your face every day while you work. But nobody escapes the paperwork. Name, height, worst habit. What do you write under worst habit?",
+      "answers": [
+        { "worlds": ["cake"], "near": "burrow", "text": "I like gossiping a bit too much." },
+        { "worlds": ["burrow"], "near": "monsters", "text": "I always think there's more going on than it seems." },
+        { "worlds": ["sushi"], "near": "cake", "text": "I take my time with everything. People always end up waiting for me." },
+        { "worlds": ["robots"], "near": "monsters", "text": "I can't relax. I keep thinking of what I could be doing with that time." },
+        { "worlds": ["monsters"], "near": "robots", "text": "I'm not very good at paying attention: I get distracted from my tasks, I can't focus on just one thing at a time, and I keep losing my things." },
+        { "worlds": ["hub"], "near": "sushi", "text": "I procrastinate and try to escape reality." }
+      ]
+    },
+    {
+      "id": "market", "time": "02:30", "place": "The party",
+      "text": "He stamps your passport and lets you through. There's a party on the first shelf, and you don't know anyone. What are you doing half an hour later?",
+      "answers": [
+        { "worlds": ["cake"], "near": "burrow", "text": "Having fun with the mini girls.",
+          "fill": { "drawing": "girl", "friend": "the mini girl you danced with all night", "he": "she", "him": "her", "his": "her" } },
+        { "worlds": ["burrow"], "near": "monsters", "text": "Observing the magic of this tiny world.",
+          "fill": { "drawing": "firefly", "friend": "the firefly who showed you around", "he": "he", "him": "him", "his": "his" } },
+        { "worlds": ["sushi"], "near": "cake", "text": "Helping the chef find his secret recipe. He lost it somewhere in here.",
+          "fill": { "drawing": "chef", "friend": "the chef you helped", "he": "he", "him": "him", "his": "his" } },
+        { "worlds": ["robots"], "near": "hub", "text": "Analysing the DJ's setup. Mini tech is crazy cool!",
+          "fill": { "drawing": "dj", "friend": "the DJ whose speaker you fixed", "he": "he", "him": "him", "his": "his" } },
+        { "worlds": ["monsters", "hub"], "text": "On the balcony with the bugs, curious about their tiny worlds.",
+          "fill": { "drawing": "beetle", "friend": "the beetle you talked to on the balcony", "he": "he", "him": "him", "his": "his" } }
+      ]
+    },
+    {
+      "id": "switch", "time": "03:10", "place": "The red switch",
+      "text": "On the way out there's a big red switch. The sign says: ONE POWER, UNTIL MORNING. Which one do you ask for?",
+      "answers": [
+        { "worlds": ["cake"], "near": "burrow", "text": "Unlimited money." },
+        { "worlds": ["burrow"], "near": "cake", "text": "Real magic. Spells, potions, all of it." },
+        { "worlds": ["sushi"], "near": "cake", "text": "Total control over everything around me." },
+        { "worlds": ["robots"], "near": "hub", "text": "Time travel, and stopping time again whenever I want." },
+        { "worlds": ["monsters"], "near": "robots", "text": "I can't choose. Can I have all of them?" },
+        { "worlds": ["hub"], "near": "sushi", "text": "Teleporting anywhere." }
+      ]
+    },
+    {
+      "id": "dinner", "time": "03:45", "place": "A very late dinner",
+      "text": "After the party, {friend} invites you to dinner with {his} friends. Halfway through, {he} seems sad, but {he} doesn't say anything. What do you do?",
+      "answers": [
+        { "worlds": ["burrow", "cake"], "text": "Say nothing now. I ask {him} later, when it's just the two of us." },
+        { "worlds": ["sushi"], "near": "hub", "text": "I just keep {him} company, so {he} knows I'm there for {him}." },
+        { "worlds": ["robots"], "near": "hub", "text": "Ask if {he} needs anything, or if there's anything I can do for {him}." },
+        { "worlds": ["monsters"], "near": "burrow", "text": "I can tell what's wrong without {him} saying it, and I do something about it." },
+        { "worlds": ["hub"], "near": "sushi", "text": "Get {him} out of there. We can come back when {he}'s feeling better." }
+      ]
+    },
+    {
+      "id": "spell", "time": "04:20", "place": "The spell",
+      "text": "On the way out, {he} finally tells you. When the sun rises, you'll be big again. The thing is... to keep his people safe, the miniature god put a spell on all giants: they only ever see ordinary things. Small objects seem lifeless, bugs try to tell you something but all you hear is buzzing, and lint monsters could wave at you and you wouldn't even notice. How do you react to that?",
+      "answers": [
+        { "worlds": ["cake"], "near": "burrow", "text": "I hug {him} and ask {him} to leave me notes anyway, even if the writing is so tiny that all I'll see is dots.",
+          "fill": { "after": "" } },
+        { "worlds": ["burrow"], "near": "cake", "text": "Everything makes sense now. I always thought there must be something more. I'm happy it's true, but sad I'll never see them again.",
+          "fill": { "after": "" } },
+        { "worlds": ["sushi"], "near": "cake", "text": "I stay calm and think of a way to reason with the miniature god.",
+          "fill": { "after": "You find the miniature god and he listens to you, but not even he can undo the spell. " } },
+        { "worlds": ["robots"], "near": "monsters", "text": "I immediately start thinking about something I could build, so we can still talk.",
+          "fill": { "after": "You try to build something, but nothing gets past the spell. " } },
+        { "worlds": ["monsters", "hub"], "text": "I get sad. I wish I could turn tiny every night and visit the desk world.",
+          "fill": { "after": "" } }
+      ]
+    },
+    {
+      "id": "lost", "time": "05:00", "place": "The last hour",
+      "text": "{after}The sun rises in an hour. How do you spend the last hour with your friend?",
+      "answers": [
+        { "worlds": ["cake"], "near": "sushi", "text": "We see who else is awake, tell them everything, and say goodbye properly.",
+          "fill": { "start": "When all the goodbyes are said, your friend asks for one last thing: to visit a dark corner {he}'s always been too scared to go to." } },
+        { "worlds": ["burrow"], "near": "monsters", "text": "I ask all the questions I still have about this world.",
+          "fill": { "start": "When you run out of questions, your friend has one too: what's in the dark corner {he}'s always been too scared to visit?" } },
+        { "worlds": ["sushi"], "near": "cake", "text": "My friend teaches me the tiny people's most valuable skill, so I leave with something better than treasure.",
+          "fill": { "start": "Once you've learned the skill, your friend asks for something in return: to visit a dark corner {he}'s always been too scared to go to." } },
+        { "worlds": ["robots"], "near": "hub", "text": "I make something small, so my friend has something to remember me by.",
+          "fill": { "start": "Your friend loves the gift, and asks for one last thing: to visit a dark corner {he}'s always been too scared to go to." } },
+        { "worlds": ["monsters"], "near": "burrow", "text": "We do a bit of everything. We won't finish any of it, but that's fine.",
+          "fill": { "start": "There's one thing left that you haven't even started: your friend wants to visit a dark corner {he}'s always been too scared to go to." } },
+        { "worlds": ["hub"], "near": "sushi", "text": "We explore as much of the tiny world as we can before the sun comes up.",
+          "fill": { "start": "You've explored everything except one dark corner at the top of the shelf." } }
+      ]
+    }
+  ],
+  "lights": {
+    "time": "05:45",
+    "place": "The dark corner",
+    "one": "{start} You go there together and find six doors. Only one light is on. You can't see inside, but you can hear something. {door}",
+    "more": "{start} You go there together and find six doors. Only {n} lights are on. You can't see inside, but you can hear something. {doors}",
+    "secret": "This was no ordinary door. Every time a giant imagines a new world, it comes to life somewhere, or inside something, tiny and real. Long ago, the tiny people built doors out of their worlds, because they wanted to explore ours. The miniature god's spell protects them out there, but it doesn't work in here: this is their home. And this door opened for you, because it's the world where you'd fit in best."
+  },
+  "worlds": {
+    "cake": {
+      "name": "The Cake Shop",
+      "short": "Cake Shop",
+      "color": "#ff9ec4",
+      "door": "The sound of happiness and fun.",
+      "you": "Getting ready is half the fun for you, and you'd happily get everyone else ready too. You know who isn't talking to whom, and a normal Tuesday with you somehow turns into an occasion. On a bad day you call your friends before you've even taken your coat off. Then you all go shopping.",
+      "wish": "Money that never runs out.",
+      "gift": "You can make an ordinary day feel special, and people go home happier than they came.",
+      "story": "The giant who imagined this world wanted a toy cake shop when she was little and never got one. So she imagined her own, and it came to life. It was her very first world.",
+      "waiting": "They've saved two seats by the window, one for you and one for your friend. There's news.",
+      "things": {
+        "ring": "turned into tiny money, and it never runs out.",
+        "tiny bottle": "multiplies desserts. Put one tiny drop on any of them and you can have as many as you want.",
+        "torn note": "was the secret to owning the cake shop. It's yours now, and so is the money.",
+        "pocket watch": "turns back time, so you can enjoy your favourite dessert again and again.",
+        "needle": "won't be needed here, unless you have to rescue your friends or save the day.",
+        "key": "opened this door. Now you can come in even when the shop is closed."
+      }
+    },
+    "sushi": {
+      "name": "The Sushi & Bento Shop",
+      "short": "Sushi Shop",
+      "color": "#ffb366",
+      "door": "The sound of a warm, cosy evening.",
+      "you": "You pick one thing and stay with it until you're really good at it. Then you pick the next one. Most things don't bother you, and the ones that do can wait until after lunch.",
+      "wish": "Full control of everything around you.",
+      "gift": "Control of yourself. That's why you're the only one who should be given the other one.",
+      "story": "This world started as an unfinished page in a child's sketchbook, so for more than twelve years only half of it existed. Then the giant imagined the rest.",
+      "waiting": "The lanterns are on, and two bowls are already warm, one for you and one for your friend.",
+      "things": {
+        "ring": "keeps your mind clear, so you can get through anything.",
+        "tiny bottle": "multiplies food. Put one tiny drop on any dish and the restaurant will never run out.",
+        "torn note": "was a secret recipe for endless sushi.",
+        "pocket watch": "hangs in the kitchen, still stopped. Maybe one day it will make sense and become part of your journey.",
+        "needle": "is now a magic katana, and you've become a master samurai.",
+        "key": "opened this door. It also opens the one that says AUTHORISED ACCESS ONLY."
+      }
+    },
+    "robots": {
+      "name": "The Robots' Apartment",
+      "short": "Robots",
+      "color": "#9fc3e0",
+      "door": "The sound of an invention coming to life.",
+      "you": "Once you've decided to make something, people can say what they like. They don't always get it, and you've stopped explaining. You'd often rather work than go out, and you finish what you start. If somebody treats you badly you won't shout. Something of theirs will just stop working. An evening off isn't wasted, by the way.",
+      "wish": "Time travel, and stopping time whenever you want.",
+      "gift": "Give you a box of junk and you'll make something that works.",
+      "story": "An apartment inside an old computer monitor. Everything in it used to be part of something else, the robots included. If you ever looked at a motherboard and saw a city from a plane, this apartment is inside that city.",
+      "waiting": "Bob and Beep have already hidden your charger and your friend's shoes. It means they like you both.",
+      "things": {
+        "ring": "was exactly the part the time machine needed.",
+        "tiny bottle": "brings any robot or machine to life.",
+        "torn note": "was the secret to building a time machine.",
+        "pocket watch": "really does stop time. You can finally finish everything.",
+        "needle": "didn't stay a needle for long. You turned it into a much more powerful weapon, for when you travel through time.",
+        "key": "opened this door. It also starts the time machine."
+      }
+    },
+    "monsters": {
+      "name": "The Monsters' Laundromat",
+      "short": "Laundromat",
+      "color": "#5fd0c5",
+      "door": "The sound of pure chaos.",
+      "you": "You've got nine things to do and you can only find one sock. But you notice what everyone else walks around: the odd question, the person standing alone in the corner. You're still getting to know your own monsters too. Some of them are nearly friends by now.",
+      "wish": "All of them, because you couldn't choose.",
+      "gift": "You can tell what people are thinking, mostly because you're the one who looks.",
+      "story": "A washing machine, the last place anyone would think to look. The missing socks are all here. So are the lint monsters, who are much nicer than they look.",
+      "waiting": "The lint monsters have laid two extra places for tea. They were hoping you'd bring your friend.",
+      "things": {
+        "ring": "lets you hear what the monsters are thinking.",
+        "tiny bottle": "lets you fly, and breathe underwater with the pufferfish monsters.",
+        "torn note": "went through the wash, and a hidden word appeared. Say it and the monsters will come to help.",
+        "pocket watch": "is going again, at a different speed every day. But that's part of the next journey.",
+        "needle": "is the best sword in this chaotic world. Take it on your next mission.",
+        "key": "opened this door. It also opens a secret drawer full of everything you've ever lost."
+      }
+    },
+    "hub": {
+      "name": "The Interdimensional Hub",
+      "short": "Hub",
+      "color": "#7fa6ff",
+      "door": "The sound of another world.",
+      "you": "Your head needs somewhere else to go. Some evenings that's a game or a series, and some years it's a real plane ticket. You always bring something back, even if it's only a new obsession. When things go wrong you disappear for a while, and you come back better.",
+      "wish": "Teleporting anywhere you like.",
+      "gift": "You feel at home almost anywhere.",
+      "story": "A city inside an old television, all neon and side streets. Everybody here is on a break from somewhere else.",
+      "waiting": "Your room is ready, and your friend's is right next door. They're only slightly glitchy.",
+      "things": {
+        "ring": "turned out to be a portal, a very small one.",
+        "tiny bottle": "gives you unlimited XP and infinite health, so nothing can hurt you on your missions.",
+        "torn note": "was half of a map. The person with the other half is waiting for you.",
+        "pocket watch": "is actually a teleporter.",
+        "needle": "is now a legendary sword, according to the merchant.",
+        "key": "opens any door in any world. This one was only the first."
+      }
+    },
+    "burrow": {
+      "name": "The Magic Burrow",
+      "short": "Burrow",
+      "color": "#3ecf8e",
+      "door": "The sound of magic.",
+      "you": "When you like a subject, you move in. You read one thing, then everything around it, and years later you still remember it. You want to know what's underneath, and part of you hopes it turns out to be magic. People who cross you should know that you're patient.",
+      "wish": "Real magic. Spells, potions, all of it.",
+      "gift": "You can stay with a question until it gives up.",
+      "story": "A burrow under the moss, full of potions, crystals and books. The giant who imagined it wished magic was real, and in here it is.",
+      "waiting": "The Wise Bunny has picked a book for you and one for your friend, and Mushy has made room for two on the toadstool.",
+      "things": {
+        "ring": "glows whenever somebody tells a lie.",
+        "tiny bottle": "is a magic potion. Keep it safe, you'll need it on your first magic mission.",
+        "torn note": "was half of a spell. The other half was here, inside a book.",
+        "pocket watch": "runs backwards in here. Nobody knows why.",
+        "needle": "is now a wand, and it works.",
+        "key": "opened this door. It also opens a book that's been locked for a hundred years."
+      }
+    }
+  }
+}

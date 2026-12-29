@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+
+    <meta charset="utf-8">
+    <meta name="robots" content="noindex">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>miniieca - Cart</title>
+    <meta name="author" content="Eca">
+    <meta name="description" content="miniieca: a miniiverse of handmade dioramas and miniatures">
+    <meta name="keywords" content="miniatures, dioramas, creativity, crafts">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BioRhyme:wght@200..800&amp;family=Cherry+Bomb+One&amp;family=Caprasimo&amp;family=Shrikhand&amp;display=swap">
+    <link rel="stylesheet" href="https://use.typekit.net/ypb1xny.css">
+
+    <link rel="stylesheet" href="css/comun.css">
+    <link rel="stylesheet" href="css/merch.css">
+    <link rel="stylesheet" href="css/cos.css">
+    <link rel="icon" type="image/png" href="img/favicon.png">
+
+    <script src="js/lang.js" defer></script>
+    <script src="js/miscare.js" defer></script>
+    <script src="js/cos.js" defer></script>
+
+  </head>
+
+  <body>
+
+    <video id="fundal" autoplay muted loop playsinline poster="img/fundal.jpg">
+      <source src="media/fundal.mp4" type="video/mp4">
+    </video>
+
+    <header>
+      <input type="checkbox" id="meniu-toggle">
+      <label for="meniu-toggle">
+        <svg class="icon-casa" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 11 L12 3 L21 11"/>
+          <path d="M5 9.5 V20 H19 V9.5"/>
+          <path d="M10 20 V14 H14 V20"/>
+        </svg>
+        <span class="doar-cititor">Menu</span>
+      </label>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="diorame.html">Dioramas</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+          <li><a href="merch.html">Merch</a></li>
+        </ul>
+      </nav>
+      <div class="butoane-sus">
+        <button type="button" id="buton-miscare"><span class="opreste">Pause motion</span><span class="porneste">Play motion</span></button>
+        <button type="button" id="buton-limba" title="Change language"><span class="limba-en">EN</span> / <span class="limba-ro">RO</span></button>
+      </div>
+    </header>
+
+    <main>
+
+      <div class="shop-sus">
+        <h1>Your cart</h1>
+        <a class="spre-magazin" href="merch.html">Back to the shop</a>
+      </div>
+
+      <div class="cos-pagina">
+        <div id="cos-lista" class="grila-produse"></div>
+
+        <section id="magazin">
+          <h2>Checkout</h2>
+          <p id="cos-transport"></p>
+          <p id="cos-total"></p>
+          <p id="salut"></p>
+          <form id="form-login">
+            <label>Username <input type="text" name="user" required></label>
+            <label>Password <input type="password" name="parola" required></label>
+            <button type="submit">Log in</button>
+          </form>
+          <button type="button" id="logout" hidden>Log out</button>
+
+          <form id="form-comanda" method="post" action="#magazin" target="_self" hidden>
+            <fieldset>
+              <legend>About you</legend>
+              <label>Name <input type="text" name="nume" minlength="3" maxlength="30" required></label>
+              <label>Date of birth <input type="date" name="nastere" min="1900-01-01" max="2013-12-31" required></label>
+              <label>Discount code, like MINI-2026 (optional) <input type="text" name="cod" pattern="MINI-[0-9]{4}"></label>
+              <p id="text-reducere" role="status"></p>
+            </fieldset>
+
+            <fieldset>
+              <legend>Contact</legend>
+              <label>Email <input type="email" name="email" pattern="[^@\s]+@[^@\s]+\.[A-Za-z]{2,}" required></label>
+              <label>Phone, 8 to 15 digits <input type="tel" name="telefon" pattern="\+?[0-9]{8,15}" required></label>
+              <label>Website (optional) <input type="url" name="site" pattern="https?://.+\..+"></label>
+              <label>Country
+                <select name="tara" required>
+                  <option value="">Choose a country</option>
+                  <optgroup label="Europe">
+                    <option data-km="0">Romania</option>
+                    <option data-km="1870">France</option>
+                    <option data-km="2090">United Kingdom</option>
+                  </optgroup>
+                  <optgroup label="Americas">
+                    <option data-km="7980">United States</option>
+                    <option data-km="7410">Canada</option>
+                  </optgroup>
+                  <optgroup label="Asia">
+                    <option data-km="8880">Japan</option>
+                    <option data-km="7930">South Korea</option>
+                  </optgroup>
+                </select>
+              </label>
+              <p id="tara-transport" role="status"></p>
+              <label>City <input type="text" name="oras" list="orase" required></label>
+              <datalist id="orase">
+                <option>Bucharest</option>
+                <option>London</option>
+                <option>Paris</option>
+                <option>Tokyo</option>
+              </datalist>
+              <label>Address, with number <textarea name="adresa" rows="3" required></textarea></label>
+            </fieldset>
+
+            <fieldset>
+              <legend>Custom mini</legend>
+              <p>Would you like a mini made just for you?</p>
+              <div class="alegere">
+                <label><input type="radio" name="custom" value="yes"> Yes</label>
+                <label><input type="radio" name="custom" value="no" checked> No</label>
+              </div>
+              <fieldset id="campuri-custom" hidden disabled>
+                <legend class="doar-cititor">Your custom mini</legend>
+                <label>Height in cm (2 to 15) <input type="number" name="inaltime" min="2" max="15"></label>
+                <div>
+                  <label for="buget">Budget:</label> <output id="buget-val" for="buget">€50</output>
+                  <input type="range" id="buget" name="buget" min="10" max="200" step="10" value="50">
+                </div>
+                <label>Gift wrap colour <input type="color" id="culoare" name="culoare" value="#0d0062"></label>
+                <label>Tell us about you: hobbies, pets, favourite colours <textarea name="despre" rows="4" maxlength="600"></textarea></label>
+                <label>Reference photos, up to 20 <input type="file" name="poze" accept="image/*" multiple></label>
+              </fieldset>
+            </fieldset>
+
+            <fieldset>
+              <legend>Delivery</legend>
+              <label><input type="radio" name="loc" value="your door" checked> To my door</label>
+              <label><input type="radio" name="loc" value="the nearest easybox"> To the nearest easybox</label>
+              <hr>
+              <label><input type="radio" name="livrare" value="standard" checked> Standard</label>
+              <label><input type="radio" name="livrare" value="express"> Express</label>
+            </fieldset>
+
+            <fieldset>
+              <legend>How did you find us?</legend>
+              <label><input type="checkbox" name="sursa" value="youtube" checked> YouTube</label>
+              <label><input type="checkbox" name="sursa" value="instagram"> Instagram</label>
+              <label><input type="checkbox" name="sursa" value="friend"> A friend</label>
+            </fieldset>
+
+            <label>Note <textarea name="nota" rows="3"></textarea></label>
+            <fieldset>
+              <legend>Payment (demo)</legend>
+              <p>Nothing is charged, so please don't use a real card. We'll lend you ours!</p>
+              <div class="card">
+                <label>Card number <input type="text" name="card" placeholder="&bull;&bull;&bull;&bull; &bull;&bull;&bull;&bull; &bull;&bull;&bull;&bull; &bull;&bull;&bull;&bull;" readonly></label>
+                <label>Name <input type="text" name="cardnume" placeholder="Your name" readonly></label>
+                <label>Expires <input type="text" name="cardexpira" placeholder="MM/YY" readonly></label>
+                <label>CVC <input type="text" name="cardcvc" placeholder="&bull;&bull;&bull;" readonly></label>
+              </div>
+              <button type="button" id="card-demo">Use the demo card</button>
+            </fieldset>
+
+            <label><input type="checkbox" name="acord" required> I understand this is a demo shop</label>
+            <p id="total-jos"></p>
+            <button type="submit">Place order</button>
+            <button type="reset">Reset</button>
+          </form>
+          <p id="mesaj" role="status"></p>
+        </section>
+      </div>
+
+    </main>
+
+    <footer>
+      <p>&copy; 2026 miniieca &middot; <a href="https://www.youtube.com/@miniieca" target="_blank" rel="noopener">YouTube</a></p>
+    </footer>
+
+  </body>
+
+</html>

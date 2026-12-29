@@ -1,0 +1,25 @@
+# original photos and videos, not used by the site
+img/sushi shop/
+img/the magic burrow/
+img/diorame plan/
+img/caiet/
+img/20260202*
+img/cake/20240726_224235.jpg
+img/cake/img.jpg
+img/cake/intro.mp4
+img/cake/intro-rev.mp4
+img/cake/v2.mp4
+img/cake/principal.jpg
+img/merch/20*
+img/merch/IMG*
+img/merch/received*
+img/merch/SmartSelect*
+img/merch/17855386395428971.webp
+img/merch/rat1.jpg
+img/merch/rat2.jpg
+img/merch/rat3.jpg
+media/me/
+media/sushi/*.mov
+
+# upload helper
+*.bat

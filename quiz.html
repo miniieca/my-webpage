@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+
+    <meta charset="utf-8">
+    <meta name="robots" content="noindex">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Which miniiverse do you belong to? · miniieca</title>
+    <meta name="author" content="Eca">
+    <meta name="description" content="A quiz about six tiny worlds: spend one night on the craft table and find out which miniiverse you belong to">
+    <meta name="keywords" content="miniatures, dioramas, quiz, miniiverse">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BioRhyme:wght@200..800&amp;family=Cherry+Bomb+One&amp;family=Caprasimo&amp;family=Shrikhand&amp;display=swap">
+    <link rel="stylesheet" href="https://use.typekit.net/ypb1xny.css">
+
+    <link rel="stylesheet" href="css/comun.css">
+    <link rel="stylesheet" href="css/quiz.css">
+    <script src="js/lang.js" defer></script>
+    <script src="js/miscare.js" defer></script>
+    <script src="js/quiz.js" defer></script>
+    <link rel="icon" type="image/png" href="img/favicon.png">
+
+  </head>
+
+  <body class="pagina-quiz">
+
+    <video id="fundal" autoplay muted loop playsinline poster="img/fundal.jpg">
+      <source src="media/fundal.mp4" type="video/mp4">
+    </video>
+    <div id="lampa" aria-hidden="true"></div>
+
+    <header>
+      <input type="checkbox" id="meniu-toggle">
+      <label for="meniu-toggle">
+        <svg class="icon-casa" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 11 L12 3 L21 11"/>
+          <path d="M5 9.5 V20 H19 V9.5"/>
+          <path d="M10 20 V14 H14 V20"/>
+        </svg>
+        <span class="doar-cititor">Menu</span>
+      </label>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="diorame.html">Dioramas</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+          <li><a href="merch.html">Merch</a></li>
+        </ul>
+      </nav>
+      <div class="butoane-sus">
+        <button type="button" id="buton-miscare"><span class="opreste">Pause motion</span><span class="porneste">Play motion</span></button>
+        <button type="button" id="buton-limba" title="Change language"><span class="limba-en">EN</span> / <span class="limba-ro">RO</span></button>
+      </div>
+    </header>
+
+    <main>
+
+      <section id="start">
+        <div id="raft" aria-hidden="true"></div>
+        <h1>Which miniiverse do you belong to?</h1>
+        <p id="mesaj">One night, twelve questions and a snail in uniform. It takes about six minutes.</p>
+        <button id="buton-start" class="bula" disabled>Fall asleep</button>
+      </section>
+
+      <section id="scena" hidden>
+        <svg id="rigla" viewBox="0 30 560 122" aria-hidden="true">
+          <use id="decor"/>
+          <use href="img/quiz/desene.svg#masura"/>
+          <g id="papusa">
+            <use id="prieten" x="-57"/>
+            <use href="img/quiz/desene.svg#papusa-mica"/>
+            <use id="obiect-in-mana" x="9" y="-34" width="24" height="24"/>
+          </g>
+        </svg>
+        <div id="usi" aria-hidden="true"></div>
+        <p class="cand"><b id="ora"></b> <span id="loc"></span></p>
+        <p id="intrebare" tabindex="-1"></p>
+        <div id="raspunsuri"></div>
+        <button id="inapoi" class="buton-simplu">Change my last answer</button>
+      </section>
+
+      <section id="trecere" hidden>
+        <div class="usa luminata" aria-hidden="true"></div>
+        <p id="secretul" tabindex="-1"></p>
+        <button id="buton-treci" class="buton-quiz">Step through</button>
+      </section>
+
+      <section id="lume" hidden>
+        <p id="eticheta"></p>
+        <h1 id="nume" tabindex="-1"></h1>
+
+        <div id="vitrina">
+          <div id="rama">
+            <div id="poza">
+              <img id="afara" src="img/worlds/cake-out.svg" alt="" loading="lazy">
+              <img id="inauntru" src="img/worlds/cake-in.svg" alt="" loading="lazy">
+            </div>
+          </div>
+          <button id="anterioara" class="sageata" aria-label="Previous world">‹</button>
+          <button id="urmatoarea" class="sageata" aria-label="Next world">›</button>
+        </div>
+        <p id="indiciu"></p>
+
+        <div class="butoane">
+          <button id="buton-intra" class="buton-quiz"></button>
+          <button id="buton-galerie" class="buton-quiz">All the worlds</button>
+        </div>
+
+        <div class="text-lume">
+          <p id="poveste"></p>
+          <h2 id="de-ce">So, why do you belong here?</h2>
+          <p id="despre"></p>
+          <p id="asteapta"></p>
+        </div>
+
+        <div id="rezultat" class="text-lume">
+          <dl class="puteri">
+            <div>
+              <dt>The power this world gives you</dt>
+              <dd id="putere-dorita"></dd>
+            </div>
+            <div>
+              <dt>The power you already have</dt>
+              <dd id="putere-reala"></dd>
+            </div>
+          </dl>
+          <div class="obiect">
+            <svg viewBox="0 0 28 28" aria-hidden="true"><use id="obiect-desen"/></svg>
+            <p id="obiect-text"></p>
+          </div>
+          <h2>Your map</h2>
+          <svg id="harta" viewBox="-165 -165 330 330" role="img" aria-label="How close you are to each of the six worlds">
+            <use href="img/quiz/desene.svg#harta-fundal"/>
+            <polygon id="harta-forma"/>
+            <g id="harta-lumi"></g>
+          </svg>
+          <h2 id="vecina-nume"></h2>
+          <p id="vecina-text"></p>
+          <details>
+            <summary>What gave you away</summary>
+            <ul id="motive"></ul>
+          </details>
+          <h2>Your passport</h2>
+          <div id="pasaport"></div>
+          <div class="butoane">
+            <button id="din-nou" class="buton-quiz">Play again</button>
+            <button id="buton-exploreaza" class="buton-quiz">Explore other tiny worlds</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="galerie" hidden>
+        <h1 id="titlu-galerie" tabindex="-1">The whole miniiverse</h1>
+        <p>Pick a world and look around. Everything in there has a place and a reason.</p>
+        <div id="carduri"></div>
+      </section>
+
+    </main>
+
+    <footer>
+      <p>&copy; 2026 miniieca &middot; <a href="https://www.youtube.com/@miniieca" target="_blank" rel="noopener">YouTube</a></p>
+    </footer>
+
+  </body>
+
+</html>

@@ -1,0 +1,293 @@
+{
+  "title": "Cărui miniivers îi aparții?",
+  "order": ["cake", "burrow", "sushi", "robots", "monsters", "hub"],
+  "neighbours": [
+    { "worlds": ["cake", "sushi"], "text": "Amândouă pun o masă frumoasă. În Cake Shop e pentru cei adunați în jurul ei, în Sushi Shop e pentru mâncare." },
+    { "worlds": ["sushi", "hub"], "text": "Amândouă iubesc Japonia. Una a găsit acolo un colț liniștit și a rămas, cealaltă schimbă mereu trenul." },
+    { "worlds": ["hub", "robots"], "text": "Hub-ul ia pauza pe care roboții nu și-o iau niciodată." },
+    { "worlds": ["robots", "monsters"], "text": "Amândouă păstrează lucrurile pe care alții le aruncă. Roboții le repară, monștrii se împrietenesc cu ele." },
+    { "worlds": ["monsters", "burrow"], "text": "Ambele lumi iubesc lucrurile ciudate. Monștrii trăiesc cu ele, iar locuitorii vizuinii le studiază." },
+    { "worlds": ["burrow", "cake"], "text": "Amândouă adună lucruri frumoase. Vizuina vrea să știe ce înseamnă, Cake Shop știe unde să le pună." }
+  ],
+  "scenes": [
+    {
+      "id": "wake", "time": "23:40", "place": "Masa de lucru",
+      "text": "Ai adormit la masa ta de lucru. Când te trezești, ai doar doi centimetri. Ce faci mai întâi?",
+      "answers": [
+        { "worlds": ["cake"], "near": "burrow", "text": "Văd dacă mai e cineva mic pe aici. M-ar putea ajuta." },
+        { "worlds": ["sushi"], "near": "hub", "text": "Încă nimic. Mă uit și analizez ce e în jurul meu." },
+        { "worlds": ["monsters", "burrow"], "text": "Mă uit pe sub lucruri. Poate găsesc ceva de folos." },
+        { "worlds": ["hub", "robots"], "text": "O iau la pas. Mă lămuresc eu pe drum." }
+      ]
+    },
+    {
+      "id": "thing", "time": "23:55", "place": "Cutia cu mărunțișuri",
+      "text": "Pe masă e o cutie cu mărunțișuri. Poți căra un singur lucru. Pe care îl iei?",
+      "answers": [
+        { "worlds": ["cake"], "near": "sushi", "thing": "ring", "text": "Inelul. Pare cel mai valoros lucru de aici (nu am bani în miniatură).",
+          "fill": { "use": "Îi spun că inelul e blestemat. Nu trebuie să știe că nu e.", "doors": "La ce ușă bați?", "door": "Bați la ușă." } },
+        { "worlds": ["burrow"], "near": "monsters", "thing": "tiny bottle", "text": "Sticluța. Nu are etichetă, dar lichidul din ea sclipește.",
+          "fill": { "use": "Nu știu ce e în sticluță, dar nici el nu știe, așa că îl pot amenința cu ea.", "doors": "La ce ușă bați?", "door": "Bați la ușă." } },
+        { "worlds": ["sushi"], "near": "cake", "thing": "torn note", "text": "Biletul rupt. Pe el scrie ceva misterios. Poate e un indiciu sau ceva.",
+          "fill": { "use": "Îi flutur biletul rupt prin față și îi spun că e un document oficial.", "doors": "La ce ușă bați?", "door": "Bați la ușă." } },
+        { "worlds": ["robots"], "near": "hub", "thing": "pocket watch", "text": "Ceasul de buzunar oprit. E ceva foarte ciudat la el.",
+          "fill": { "use": "Îi legăn ceasul de buzunar prin fața ochilor până adoarme.", "doors": "La ce ușă bați?", "door": "Bați la ușă." } },
+        { "worlds": ["monsters"], "near": "robots", "thing": "needle", "text": "Acul. La mărimea asta e o sabie, în caz că am nevoie de o armă.",
+          "fill": { "use": "La mărimea asta, acul e o sabie.", "doors": "La ce ușă bați?", "door": "Bați la ușă." } },
+        { "worlds": ["hub"], "near": "robots", "thing": "key", "text": "Cheia. Trebuie să fie o ușă pe aici, pe undeva.",
+          "fill": { "use": "Cheia e cât o bâtă, așa că o folosesc ca pe una.", "doors": "Încă ai cheia. Ce ușă descui?", "door": "Scoți cheia." } }
+      ]
+    },
+    {
+      "id": "house", "time": "00:20", "place": "Căsuța neterminată",
+      "text": "În spatele borcanelor cu vopsea e o căsuță neterminată, cu trei pereți și jumătate de acoperiș. E adăpostul tău pe parcursul acestei nopți. Care e primul lucru pe care îl faci?",
+      "answers": [
+        { "worlds": ["cake"], "near": "sushi", "text": "Mut lucrurile ca să mi se potrivească." },
+        { "worlds": ["burrow"], "near": "cake", "text": "Mă uit și mă minunez de toate lucrurile minuscule dinăuntru." },
+        { "worlds": ["sushi", "monsters"], "text": "O las așa cum e. Mă bucur că am un adăpost, fie și cu jumătate de acoperiș." },
+        { "worlds": ["robots"], "near": "monsters", "text": "Astup golul din perete. Altfel nu pot să dorm." },
+        { "worlds": ["hub"], "near": "sushi", "text": "Nimic, nu prea mă interesează. Nu rămân aici decât dacă chiar e nevoie." }
+      ]
+    },
+    {
+      "id": "dark", "time": "01:05", "place": "Stingerea",
+      "text": "Lampa de birou se stinge, iar zeul miniaturilor oprește timpul doar pentru tine. Ia-ți câte ore vrei, dar există o regulă: dacă pleci în explorare, timpul pornește din nou. Ce faci mai întâi?",
+      "answers": [
+        { "worlds": ["cake", "sushi"], "text": "Mănânc mâncarea lăsată aici de „versiunea mea mare”. Pot mânca oricât vreau, fiindcă pentru versiunea mea mini mâncarea uriașă pare infinită. Mi-era tare foame." },
+        { "worlds": ["burrow"], "near": "cake", "text": "Citesc și explorez cât mai multe subiecte, cercetez, caut un sens. Mereu mi-am dorit să am destul timp pentru asta." },
+        { "worlds": ["robots"], "near": "hub", "text": "Termin toate sarcinile pe care le avea „versiunea mea mare” și fac, în sfârșit, toate proiectele pentru care n-am avut niciodată timp. Orice altceva poate să aștepte." },
+        { "worlds": ["monsters"], "near": "robots", "text": "Nu mă pot hotărî, vreau să fac totul, așa că primul lucru ar fi probabil să iau ceva de mâncare în timp ce mă uit la un film, în timp ce mă gândesc la ce am de făcut." },
+        { "worlds": ["hub"], "near": "robots", "text": "Mă bucur de timpul liber și mă relaxez, cu toate filmele pe care am vrut mereu să le văd. Chiar aveam nevoie de o pauză." }
+      ]
+    },
+    {
+      "id": "advice", "time": "01:30", "place": "Suportul de creioane",
+      "text": "În clipa în care pleci în explorare, timpul pornește din nou și lampa de birou se aprinde la loc. Un creion bătrân te judecă din priviri și se răstește: „Nu ai ce căuta aici. Îmi dau seama că nu faci parte din această lume.” Ce îi spui?",
+      "answers": [
+        { "worlds": ["cake"], "near": "burrow", "text": "„Dar tu cine ești, mai exact?”" },
+        { "worlds": ["burrow"], "near": "monsters", "text": "„Cum îți dai seama?”" },
+        { "worlds": ["sushi", "monsters"], "text": "„De ce ești nervos?”" },
+        { "worlds": ["robots"], "near": "monsters", "text": "„Logic. Și? Care-i problema?”" },
+        { "worlds": ["hub"], "near": "robots", "text": "„Stai liniștit, sunt doar în trecere.”" }
+      ]
+    },
+    {
+      "id": "border", "time": "01:50", "place": "Controlul la frontieră",
+      "text": "Se pare că pe creion îl supără un singur lucru: „versiunea ta mare” îl tot ascute. Încă râzi de asta când o lanternă îți luminează fața. E un melc în uniformă, care păzește scările spre raft. Nu te recunoaște, așa că hotărăște că ești un intrus și te atacă. Ce faci?",
+      "answers": [
+        { "worlds": ["cake", "hub"], "text": "Fug de el și încep să mă cațăr pe raft. Cât de rapid poate fi un melc?" },
+        { "worlds": ["burrow", "monsters"], "text": "Chem niște creaturi pe care le-am întâlnit pe drum și le trimit după el." },
+        { "worlds": ["sushi"], "near": "hub", "text": "Îmi păstrez calmul și încerc să găsesc o soluție." },
+        { "worlds": ["robots"], "near": "monsters", "text": "Îl înfrunt. {use}" }
+      ]
+    },
+    {
+      "id": "form", "time": "02:05", "place": "Formularul 2B",
+      "text": "Reușești să ajungi pe raft, unde mai e un melc, la un birou. El te recunoaște: de aici, de sus, îți vede fața în fiecare zi, când lucrezi. Dar nimeni nu scapă de hârțogărie. Nume, înălțime, cel mai prost obicei. Ce scrii la cel mai prost obicei?",
+      "answers": [
+        { "worlds": ["cake"], "near": "burrow", "text": "Îmi place să bârfesc." },
+        { "worlds": ["burrow"], "near": "monsters", "text": "Mereu cred că se întâmplă mai multe decât pare." },
+        { "worlds": ["sushi"], "near": "cake", "text": "Nu-mi place să mă grăbesc. Lumea ajunge mereu să mă aștepte." },
+        { "worlds": ["robots"], "near": "monsters", "text": "Nu mă pot relaxa. Mă tot gândesc la ce aș putea face în timpul ăla." },
+        { "worlds": ["monsters"], "near": "robots", "text": "Nu stau prea bine cu atenția: ori mă distrage ceva de la ce am de făcut, ori îmi pierd lucrurile." },
+        { "worlds": ["hub"], "near": "sushi", "text": "Amân totul și încerc să evadez din realitate." }
+      ]
+    },
+    {
+      "id": "market", "time": "02:30", "place": "Petrecerea",
+      "text": "Îți ștampilează pașaportul și te lasă să treci. Pe primul raft e o petrecere și nu cunoști pe nimeni. Ce faci o jumătate de oră mai târziu?",
+      "answers": [
+        { "worlds": ["cake"], "near": "burrow", "text": "Mă distrez cu mini-fetele.",
+          "fill": { "drawing": "girl", "friend": "mini-fata cu care ai dansat toată noaptea", "lui": "ei", "el": "ea", "il": "o", "Il": "O", "trist": "tristă", "prietenul": "prietena ta", "Prietenul": "Prietena ta", "prietenul meu": "prietena mea", "prietenului": "prietenei tale" } },
+        { "worlds": ["burrow"], "near": "monsters", "text": "Observ magia acestei lumi minuscule.",
+          "fill": { "drawing": "firefly", "friend": "licuriciul care ți-a arătat împrejurimile", "lui": "lui", "el": "el", "il": "îl", "Il": "Îl", "trist": "trist", "prietenul": "prietenul tău", "Prietenul": "Prietenul tău", "prietenul meu": "prietenul meu", "prietenului": "prietenului tău" } },
+        { "worlds": ["sushi"], "near": "cake", "text": "Îl ajut pe bucătar să-și găsească rețeta secretă. A pierdut-o pe aici, pe undeva.",
+          "fill": { "drawing": "chef", "friend": "bucătarul pe care l-ai ajutat", "lui": "lui", "el": "el", "il": "îl", "Il": "Îl", "trist": "trist", "prietenul": "prietenul tău", "Prietenul": "Prietenul tău", "prietenul meu": "prietenul meu", "prietenului": "prietenului tău" } },
+        { "worlds": ["robots"], "near": "hub", "text": "Analizez echipamentul DJ-ului. Tehnologia mini e incredibil de tare!",
+          "fill": { "drawing": "dj", "friend": "DJ-ul căruia i-ai reparat boxa", "lui": "lui", "el": "el", "il": "îl", "Il": "Îl", "trist": "trist", "prietenul": "prietenul tău", "Prietenul": "Prietenul tău", "prietenul meu": "prietenul meu", "prietenului": "prietenului tău" } },
+        { "worlds": ["monsters", "hub"], "text": "Stau pe balcon cu gâzele și vreau să aflu totul despre lumile lor minuscule.",
+          "fill": { "drawing": "beetle", "friend": "gândăcelul cu care ai vorbit pe balcon", "lui": "lui", "el": "el", "il": "îl", "Il": "Îl", "trist": "trist", "prietenul": "prietenul tău", "Prietenul": "Prietenul tău", "prietenul meu": "prietenul meu", "prietenului": "prietenului tău" } }
+      ]
+    },
+    {
+      "id": "switch", "time": "03:10", "place": "Butonul roșu",
+      "text": "La ieșire e un buton mare și roșu. Pe indicator scrie: O SINGURĂ PUTERE, PÂNĂ DIMINEAȚĂ. Pe care o ceri?",
+      "answers": [
+        { "worlds": ["cake"], "near": "burrow", "text": "Bani nelimitați." },
+        { "worlds": ["burrow"], "near": "cake", "text": "Magie adevărată. Vrăji, poțiuni, tot." },
+        { "worlds": ["sushi"], "near": "cake", "text": "Control total asupra a tot ce mă înconjoară." },
+        { "worlds": ["robots"], "near": "hub", "text": "Să călătoresc în timp și să-l opresc din nou oricând vreau." },
+        { "worlds": ["monsters"], "near": "robots", "text": "Nu pot alege. Le pot avea pe toate?" },
+        { "worlds": ["hub"], "near": "sushi", "text": "Teleportare oriunde." }
+      ]
+    },
+    {
+      "id": "dinner", "time": "03:45", "place": "O cină foarte târzie",
+      "text": "După petrecere, {friend} te invită la cină cu prietenii {lui}. Pe la jumătatea cinei, {el} pare {trist}, dar nu spune nimic. Ce faci?",
+      "answers": [
+        { "worlds": ["burrow", "cake"], "text": "Acum nu spun nimic. {Il} întreb mai târziu, când suntem doar noi." },
+        { "worlds": ["sushi"], "near": "hub", "text": "Îi țin companie, atât, ca să știe că sunt acolo pentru {el}." },
+        { "worlds": ["robots"], "near": "hub", "text": "Întreb dacă are nevoie de ceva sau dacă {il} pot ajuta cu ceva." },
+        { "worlds": ["monsters"], "near": "burrow", "text": "Îmi dau seama ce are fără să-mi spună și fac ceva în privința asta." },
+        { "worlds": ["hub"], "near": "sushi", "text": "{Il} scot de acolo. Ne putem întoarce când se simte mai bine." }
+      ]
+    },
+    {
+      "id": "spell", "time": "04:20", "place": "Vraja",
+      "text": "La plecare, {el} îți spune, în sfârșit, ce are. Când răsare soarele, o să fii din nou mare. Problema e că... pentru a-și ține poporul în siguranță, zeul miniaturilor a aruncat o vrajă asupra tuturor uriașilor: ei văd mereu doar lucruri obișnuite. Obiectele mici par lipsite de viață, gâzele încearcă să-ți spună ceva, dar tu auzi doar bâzâit, iar monștrii de scame ți-ar putea face cu mâna și nici n-ai observa. Cum reacționezi?",
+      "answers": [
+        { "worlds": ["cake"], "near": "burrow", "text": "{Il} îmbrățișez și {il} rog să-mi lase bilețele oricum, chiar dacă scrisul e atât de mic, încât o să văd doar puncte.",
+          "fill": { "after": "" } },
+        { "worlds": ["burrow"], "near": "cake", "text": "Acum totul are sens. Mereu am crezut că trebuie să fie ceva mai mult. Mă bucur că e adevărat, dar mă întristează că n-o să-i mai văd niciodată.",
+          "fill": { "after": "" } },
+        { "worlds": ["sushi"], "near": "cake", "text": "Îmi păstrez calmul și caut o cale să mă înțeleg cu zeul miniaturilor.",
+          "fill": { "after": "Găsești zeul miniaturilor și te ascultă, dar nu poate desface vraja. " } },
+        { "worlds": ["robots"], "near": "monsters", "text": "Încep imediat să mă gândesc la ceva ce aș putea construi, ca să putem vorbi în continuare.",
+          "fill": { "after": "Încerci să construiești ceva, dar nimic nu trece de vrajă. " } },
+        { "worlds": ["monsters", "hub"], "text": "Mă întristez. Aș vrea să mă pot micșora în fiecare noapte și să vizitez lumea de pe birou.",
+          "fill": { "after": "" } }
+      ]
+    },
+    {
+      "id": "lost", "time": "05:00", "place": "Ultima oră",
+      "text": "{after}Soarele răsare într-o oră. Cum petreci ultima oră cu {prietenul}?",
+      "answers": [
+        { "worlds": ["cake"], "near": "sushi", "text": "Vedem cine mai e treaz, le povestim totul și ne luăm rămas-bun cum se cuvine.",
+          "fill": { "start": "După ce v-ați luat rămas-bun de la toți, {prietenul} îți mai cere un singur lucru: să vizitați un colț întunecat în care i-a fost mereu prea frică să meargă." } },
+        { "worlds": ["burrow"], "near": "monsters", "text": "Pun toate întrebările pe care le mai am despre lumea asta.",
+          "fill": { "start": "Când rămâi fără întrebări, are și {prietenul} una: ce e în colțul întunecat în care i-a fost mereu prea frică să meargă?" } },
+        { "worlds": ["sushi"], "near": "cake", "text": "Învăț de la {prietenul meu} cea mai prețioasă abilitate a micuților, așa că plec cu ceva mai bun decât o comoară.",
+          "fill": { "start": "După ce înveți abilitatea, {prietenul} îți cere ceva în schimb: să vizitați un colț întunecat în care i-a fost mereu prea frică să meargă." } },
+        { "worlds": ["robots"], "near": "hub", "text": "Fac ceva mic, ca {prietenul meu} să aibă o amintire de la mine.",
+          "fill": { "start": "{Prietenul} adoră cadoul și îți mai cere un singur lucru: să vizitați un colț întunecat în care i-a fost mereu prea frică să meargă." } },
+        { "worlds": ["monsters"], "near": "burrow", "text": "Facem câte puțin din toate. N-o să terminăm nimic, dar e în regulă.",
+          "fill": { "start": "A mai rămas un lucru pe care nici măcar nu l-ați început: {prietenul} vrea să viziteze un colț întunecat în care i-a fost mereu prea frică să meargă." } },
+        { "worlds": ["hub"], "near": "sushi", "text": "Explorăm cât putem din lumea minusculă până răsare soarele.",
+          "fill": { "start": "Ați explorat tot, în afară de un colț întunecat din vârful raftului." } }
+      ]
+    }
+  ],
+  "lights": {
+    "time": "05:45",
+    "place": "Colțul întunecat",
+    "one": "{start} Mergeți acolo împreună și găsiți 6 uși. Doar la una e lumina aprinsă. Nu poți vedea înăuntru, dar auzi ceva. {door}",
+    "more": "{start} Mergeți acolo împreună și găsiți 6 uși. Doar la {n} dintre ele e lumina aprinsă. Nu poți vedea înăuntru, dar auzi ceva. {doors}",
+    "secret": "Asta n-a fost o ușă obișnuită. De fiecare dată când un uriaș își imaginează o lume nouă, ea prinde viață undeva, sau înăuntrul unui lucru, minusculă și reală. Demult, micuții au construit uși ca să iasă din lumile lor, pentru că voiau s-o exploreze pe a noastră. Vraja zeului miniaturilor îi apără acolo, afară, dar nu funcționează aici: aici e casa lor. Iar ușa asta s-a deschis pentru tine, pentru că e lumea în care te-ai potrivi cel mai bine."
+  },
+  "worlds": {
+    "cake": {
+      "name": "The Cake Shop",
+      "short": "Cake Shop",
+      "color": "#ff9ec4",
+      "door": "Sunetul fericirii și al distracției.",
+      "you": "Pentru tine, pregătirile sunt jumătate din distracție și i-ai aranja cu drag și pe toți ceilalți. Știi cine cu cine nu vorbește, iar o zi de marți obișnuită se transformă cumva, cu tine, într-o ocazie specială. Într-o zi proastă îți suni prietenii înainte să apuci să-ți dai jos haina. Apoi mergeți cu toții la cumpărături.",
+      "wish": "Bani care nu se termină niciodată.",
+      "gift": "Poți face o zi obișnuită să pară specială, iar oamenii pleacă acasă mai fericiți decât au venit.",
+      "story": "Uriașa care și-a imaginat lumea asta își dorea, când era mică, o cofetărie de jucărie și n-a primit niciodată una. Așa că și-a imaginat cofetăria ei, iar aceasta a prins viață. A fost prima ei lume.",
+      "waiting": "V-au păstrat două locuri la geam, unul pentru tine și unul pentru {prietenul}. Sunt noutăți.",
+      "things": {
+        "ring": "s-a transformat în bani în miniatură, care nu se termină niciodată.",
+        "tiny bottle": "înmulțește deserturile. Pune o picătură minusculă pe oricare dintre ele și poți avea câte vrei.",
+        "torn note": "era secretul prin care cofetăria putea fi a ta. Acum este, iar banii la fel.",
+        "pocket watch": "dă timpul înapoi, ca să te bucuri iar și iar de desertul tău preferat.",
+        "needle": "n-o să-ți fie de folos aici, decât dacă trebuie să-ți salvezi prietenii sau să salvezi ziua.",
+        "key": "a deschis ușa asta. Acum poți intra chiar și când cofetăria e închisă."
+      }
+    },
+    "sushi": {
+      "name": "The Sushi & Bento Shop",
+      "short": "Sushi Shop",
+      "color": "#ffb366",
+      "door": "Sunetul unei seri calde și tihnite.",
+      "you": "Alegi un singur lucru și rămâi la el până îți iese cu adevărat bine. Apoi îl alegi pe următorul. Cele mai multe lucruri nu te deranjează, iar cele care te deranjează pot aștepta până după prânz.",
+      "wish": "Control deplin asupra a tot ce te înconjoară.",
+      "gift": "Controlul de sine. De aceea ești singura persoană care ar trebui să-l primească și pe celălalt.",
+      "story": "Lumea asta a început ca o pagină neterminată din caietul de desen al unui copil, așa că, mai bine de doisprezece ani, a existat doar pe jumătate. Apoi uriașa și-a imaginat restul.",
+      "waiting": "Felinarele sunt aprinse și două boluri sunt deja calde, unul pentru tine și unul pentru {prietenul}.",
+      "things": {
+        "ring": "îți păstrează mintea limpede, ca să poți trece prin orice.",
+        "tiny bottle": "înmulțește mâncarea. Pune o picătură minusculă pe orice fel de mâncare, iar restaurantul nu va rămâne niciodată fără.",
+        "torn note": "era o rețetă secretă pentru sushi fără sfârșit.",
+        "pocket watch": "stă atârnat în bucătărie, tot oprit. Poate că într-o zi va avea sens și va deveni parte din călătoria ta.",
+        "needle": "e acum o katana magică, iar tu ai ajuns la rangul de maestru samurai.",
+        "key": "a deschis ușa asta. O deschide și pe cea pe care scrie ACCES DOAR PENTRU PERSONALUL AUTORIZAT."
+      }
+    },
+    "robots": {
+      "name": "The Robots' Apartment",
+      "short": "Robots",
+      "color": "#9fc3e0",
+      "door": "Sunetul unei invenții care prinde viață.",
+      "you": "Odată ce te-ai hotărât să faci ceva, lumea poate să spună ce vrea. Nu te înțeleg mereu, iar tu nu mai dai explicații. De multe ori ai prefera să lucrezi decât să ieși în oraș și termini ce începi. Dacă cineva se poartă urât cu tine, nu strigi. Doar că ceva de-al lui n-o să mai funcționeze. O seară liberă nu e timp pierdut, apropo.",
+      "wish": "Călătorii în timp și timpul oprit oricând vrei.",
+      "gift": "Dacă primești o cutie cu vechituri, faci din ele ceva care funcționează.",
+      "story": "Un apartament într-un monitor vechi de calculator. Tot ce e în el a făcut cândva parte din altceva, inclusiv roboții. Dacă te-ai uitat vreodată la o placă de bază și ai văzut un oraș din avion, apartamentul ăsta e în orașul acela.",
+      "waiting": "Bob și Beep au ascuns deja încărcătorul tău și pantofii {prietenului}. Înseamnă că vă plac.",
+      "things": {
+        "ring": "era exact piesa de care avea nevoie mașina timpului.",
+        "tiny bottle": "dă viață oricărui robot sau oricărei mașinării.",
+        "torn note": "era secretul construirii unei mașini a timpului.",
+        "pocket watch": "chiar oprește timpul. Poți, în sfârșit, să termini tot.",
+        "needle": "n-a rămas ac prea mult timp. L-ai transformat într-o armă mult mai puternică, pentru când călătorești în timp.",
+        "key": "a deschis ușa asta. Pornește și mașina timpului."
+      }
+    },
+    "monsters": {
+      "name": "The Monsters' Laundromat",
+      "short": "Laundromat",
+      "color": "#5fd0c5",
+      "door": "Sunetul haosului pur.",
+      "you": "Ai nouă lucruri de făcut și nu găsești decât o șosetă. Dar observi ce ocolesc toți ceilalți: întrebarea ciudată, omul care stă singur în colț. Și pe monștrii tăi încă îi cunoști, puțin câte puțin. Unii dintre ei ți-au devenit aproape prieteni.",
+      "wish": "Toate, pentru că n-ai putut alege.",
+      "gift": "Îți dai seama ce gândesc oamenii, mai ales pentru că tu chiar te uiți la ei.",
+      "story": "O mașină de spălat, ultimul loc în care s-ar gândi cineva să caute. Toate șosetele pierdute sunt aici. La fel și monștrii de scame, care sunt mult mai drăguți decât par.",
+      "waiting": "Monștrii de scame au pus două locuri în plus la ceai. Sperau că vii cu {prietenul}.",
+      "things": {
+        "ring": "te lasă să auzi ce gândesc monștrii.",
+        "tiny bottle": "te lasă să zbori și să respiri sub apă, alături de monștrii pești-balon.",
+        "torn note": "a trecut prin mașina de spălat și a apărut un cuvânt ascuns. Rostește-l, iar monștrii vor veni în ajutor.",
+        "pocket watch": "merge din nou, în fiecare zi cu altă viteză. Dar asta face parte din următoarea călătorie.",
+        "needle": "e cea mai bună sabie din lumea asta haotică. Ia-l cu tine în următoarea misiune.",
+        "key": "a deschis ușa asta. Deschide și un sertar secret, plin cu tot ce ai pierdut vreodată."
+      }
+    },
+    "hub": {
+      "name": "The Interdimensional Hub",
+      "short": "Hub",
+      "color": "#7fa6ff",
+      "door": "Sunetul unei alte lumi.",
+      "you": "Mintea ta are nevoie de un alt loc în care să plece. În unele seri e un joc sau un serial, iar în unii ani e un bilet de avion adevărat. Mereu aduci ceva înapoi, chiar dacă e doar o nouă obsesie. Când lucrurile merg prost, dispari o vreme și te întorci cu forțe noi.",
+      "wish": "Teleportare oriunde vrei.",
+      "gift": "Te simți acasă aproape oriunde.",
+      "story": "Un oraș într-un televizor vechi, numai neoane și străduțe lăturalnice. Toți cei de aici sunt într-o pauză de la alt loc.",
+      "waiting": "Camera ta e gata, iar cea a {prietenului} e chiar alături. Au doar câteva glitch-uri mici.",
+      "things": {
+        "ring": "s-a dovedit a fi un portal, unul foarte mic.",
+        "tiny bottle": "îți dă XP nelimitat și viață infinită, ca nimic să nu te poată răni în misiuni.",
+        "torn note": "era jumătate dintr-o hartă. Persoana cu cealaltă jumătate te așteaptă.",
+        "pocket watch": "e, de fapt, un teleportor.",
+        "needle": "e acum o sabie legendară, după spusele negustorului.",
+        "key": "deschide orice ușă din orice lume. Asta a fost doar prima."
+      }
+    },
+    "burrow": {
+      "name": "The Magic Burrow",
+      "short": "Burrow",
+      "color": "#3ecf8e",
+      "door": "Sunetul magiei.",
+      "you": "Când îți place un subiect, te muți în el. Citești un lucru, apoi tot ce e în jurul lui, iar peste ani încă îl ții minte. Vrei să știi ce se ascunde dedesubt, iar o parte din tine speră să fie magie. Cine îți face rău ar trebui să știe că ai răbdare.",
+      "wish": "Magie adevărată. Vrăji, poțiuni, tot.",
+      "gift": "Poți sta cu o întrebare până cedează ea.",
+      "story": "O vizuină sub mușchi, plină de poțiuni, cristale și cărți. Uriașa care și-a imaginat-o își dorea ca magia să fie reală, iar aici chiar este.",
+      "waiting": "The Wise Bunny a ales o carte pentru tine și una pentru {prietenul}, iar Mushy a făcut loc pentru doi pe ciupercă.",
+      "things": {
+        "ring": "strălucește ori de câte ori cineva spune o minciună.",
+        "tiny bottle": "e o poțiune magică. Păstreaz-o bine, o să ai nevoie de ea în prima ta misiune magică.",
+        "torn note": "era jumătate dintr-o vrajă. Cealaltă jumătate era aici, într-o carte.",
+        "pocket watch": "merge invers aici. Nimeni nu știe de ce.",
+        "needle": "e acum o baghetă magică și chiar funcționează.",
+        "key": "a deschis ușa asta. Deschide și o carte încuiată de o sută de ani."
+      }
+    }
+  }
+}

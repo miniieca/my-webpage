@@ -1,0 +1,198 @@
+/* pagina cosului: cardurile, butoanele si fundalurile vin din merch.css */
+
+.cos-pagina {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  align-items: start;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.spre-magazin {
+  padding: 0.3rem 1rem;
+  border-radius: 1rem;
+  background-color: white;
+  color: var(--mov-inchis);
+  font-family: var(--font-mare);
+  text-shadow: none;
+  text-decoration: none;
+}
+
+.spre-magazin:hover {
+  background-color: var(--somon);
+}
+
+#cos-lista:empty::before {
+  content: "Nothing here yet. The minis are waiting for you in the shop!";
+  grid-column: 1 / -1;
+}
+
+html:lang(ro) #cos-lista:empty::before {
+  content: "Încă nu e nimic aici. Te așteaptă minii-urile din magazin!";
+}
+
+/* bento facut in joc, desenat din piesele lui */
+
+#cos-lista .poza-produs:has(.mini) {
+  background-color: rgba(70, 36, 170, 0.5);
+}
+
+.mini {
+  position: relative;
+  width: 90%;
+  aspect-ratio: 570 / 418;
+}
+
+.mini svg {
+  position: absolute;
+}
+
+.mini > svg:first-child {
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* contul si formularul de comanda */
+
+#logout {
+  margin-bottom: 1rem;
+}
+
+#magazin h2 {
+  margin-top: 1.5rem;
+}
+
+#cos-total,
+#total-jos {
+  font-family: var(--font-mare);
+  font-size: 1.5rem;
+}
+
+#magazin form {
+  display: grid;
+  gap: 0.8rem;
+  max-width: 28rem;
+}
+
+#magazin input:not([type="radio"], [type="checkbox"]),
+#magazin select,
+#magazin textarea {
+  display: block;
+  width: 100%;
+  padding: 0.4rem;
+  border: 0;
+  border-radius: 0.5rem;
+  font: inherit;
+}
+
+#magazin [hidden] {
+  display: none;
+}
+
+#magazin {
+  padding: 0.1rem 1.5rem 1.5rem;
+  border-radius: 2rem;
+  transition: background-color 0.5s;
+}
+
+#form-comanda fieldset {
+  display: grid;
+  gap: 0.8rem;
+  min-width: 0;
+  border: 2px solid rgba(255, 255, 255, 0.35);
+  border-radius: 1rem;
+}
+
+#magazin textarea {
+  resize: none;
+}
+
+#magazin input[type="color"] {
+  height: 2.8rem;
+}
+
+#magazin hr {
+  width: 100%;
+  border: 0;
+  border-top: 2px dashed rgba(255, 255, 255, 0.35);
+}
+
+#form-comanda p {
+  margin: 0;
+}
+
+/* yes / no: pastile ca la variantele de pe Merch */
+
+#form-comanda .alegere {
+  justify-content: flex-start;
+  margin: 0;
+}
+
+#form-comanda .alegere label {
+  padding: 0.3rem 1.2rem;
+  font-size: 1rem;
+}
+
+#form-comanda #campuri-custom {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+/* cardul demo: campurile se completeaza doar din buton */
+
+.card {
+  display: grid;
+  grid-template-columns: 3fr 2fr 1fr;
+  gap: 0.8rem;
+  align-content: end;
+  aspect-ratio: 1.6;
+  padding: 1.2rem;
+  border-radius: 1.2rem;
+  background-image: linear-gradient(135deg, var(--roz), var(--turcoaz));
+  color: var(--mov-inchis);
+  font-size: 0.8rem;
+  text-shadow: none;
+}
+
+.card label:first-child {
+  grid-column: 1 / -1;
+}
+
+#magazin .card input {
+  padding: 0;
+  background-color: transparent;
+  color: var(--mov-inchis);
+  font-family: var(--font-mare);
+  font-size: 1rem;
+}
+
+#magazin .card input[name="card"] {
+  font-size: 1.4rem;
+}
+
+#magazin .card input::placeholder {
+  color: var(--mov-inchis);
+  opacity: 0.6;
+}
+
+#mesaj.succes {
+  font-family: var(--font-mare);
+  font-size: 1.5rem;
+  animation: aparitie 0.8s;
+}
+
+@keyframes aparitie {
+  from {
+    transform: scale(0.5);
+    opacity: 0;
+  }
+}
+
+@media (max-width: 900px) {
+  .cos-pagina {
+    grid-template-columns: 1fr;
+  }
+}

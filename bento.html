@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+
+    <meta charset="utf-8">
+    <meta name="robots" content="noindex">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Customize your bento! · miniieca</title>
+    <meta name="author" content="Eca">
+    <meta name="description" content="Fill a tiny bento box at the Sushi and Bento Shop and turn it into a pin, a magnet or a keychain">
+    <meta name="keywords" content="miniatures, dioramas, bento, game">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BioRhyme:wght@200..800&amp;family=Cherry+Bomb+One&amp;family=Caprasimo&amp;family=Shrikhand&amp;display=swap">
+    <link rel="stylesheet" href="https://use.typekit.net/ypb1xny.css">
+
+    <link rel="stylesheet" href="css/comun.css">
+    <link rel="stylesheet" href="css/bento.css">
+    <script src="js/miscare.js" defer></script>
+    <script src="js/bento.js" defer></script>
+    <link rel="icon" type="image/png" href="img/favicon.png">
+
+  </head>
+
+    <body class="pagina-bento">
+
+    <video id="fundal" autoplay muted loop playsinline poster="img/fundal.jpg">
+      <source src="media/fundal.mp4" type="video/mp4">
+    </video>
+
+    <header>
+      <input type="checkbox" id="meniu-toggle">
+      <label for="meniu-toggle">
+        <svg class="icon-casa" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 11 L12 3 L21 11"/>
+          <path d="M5 9.5 V20 H19 V9.5"/>
+          <path d="M10 20 V14 H14 V20"/>
+        </svg>
+        <span class="doar-cititor">Menu</span>
+      </label>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="diorame.html">Dioramas</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+          <li><a href="merch.html">Merch</a></li>
+        </ul>
+      </nav>
+      <div class="butoane-sus">
+        <button type="button" id="buton-miscare"><span class="opreste">Pause motion</span><span class="porneste">Play motion</span></button>
+      </div>
+    </header>
+
+    <main>
+
+      <h1>Customize your bento!</h1>
+
+      <div id="joc" data-cadru="choose">
+
+        <div id="scena">
+          <div class="cadru" id="choose">
+            <img src="img/bento/choose.svg" alt="The cat chef shows you two bento boxes on the counter">
+            <button type="button" class="alegere" data-tip="rice"><span>Rice bento <small>rice or onigiri + 5 items</small></span></button>
+            <button type="button" class="alegere" data-tip="sushi"><span>Sushi bento <small>up to 9 pieces of sushi</small></span></button>
+          </div>
+
+          <div class="cadru" id="bar">
+            <img src="img/bento/bar-back.svg" alt="The Sushi and Bento Shop, seen from the counter">
+            <svg class="pisica respira" aria-hidden="true"><use href="img/bento/bento-kit.svg#cat"/></svg>
+            <img src="img/bento/bar-table.svg" alt="">
+            <svg class="brat" aria-hidden="true"><use href="img/bento/bento-kit.svg#cat-arm"/></svg>
+            <img src="img/bento/bar-front.svg" alt="">
+            <svg class="iepure respira" aria-hidden="true"><use href="img/bento/bento-kit.svg#bunny"/></svg>
+            <svg class="casa" aria-hidden="true"><use href="img/bento/bento-kit.svg#register"/></svg>
+            <div class="zone"></div>
+          </div>
+
+          <div class="cadru" id="fridge">
+            <img src="img/bento/fridge.svg" alt="The open fridge, full of bento fillings and vegetables">
+            <svg class="pisica respira" aria-hidden="true"><use href="img/bento/bento-kit.svg#cat"/></svg>
+            <div class="zone"></div>
+          </div>
+        </div>
+
+        <div id="cutie">
+          <svg class="fund" aria-hidden="true"><use href="img/bento/bento-kit.svg#my-bento"/></svg>
+          <div id="piese"></div>
+          <svg class="margine" aria-hidden="true"><use href="img/bento/bento-kit.svg#my-bento-front"/></svg>
+          <button type="button" id="scoate" hidden>&times;<span class="doar-cititor">Take it out</span></button>
+        </div>
+
+        <div id="condimente"></div>
+
+        <div id="bula">
+          <p id="text" role="status"></p>
+          <form id="form-final" hidden>
+            <label>Name your bento <input type="text" name="nume" maxlength="20" autocomplete="off"></label>
+            <fieldset>
+              <legend>Turn it into a</legend>
+              <label><input type="radio" name="obiect" value="pin" checked> pin &euro;36</label>
+              <label><input type="radio" name="obiect" value="magnet"> magnet &euro;35</label>
+              <label><input type="radio" name="obiect" value="keychain"> keychain &euro;38</label>
+            </fieldset>
+            <button type="submit" id="comanda">Add to cart</button>
+          </form>
+          <div id="butoane">
+            <button type="button" id="separat" hidden>Buy it</button>
+            <button type="button" id="orez">Rice bed</button>
+            <button type="button" id="surpriza">Surprise me!</button>
+            <button type="button" id="inapoi">Back</button>
+            <button type="button" id="inainte">Next</button>
+            <a id="spre-cos" href="cos.html">Go to cart</a>
+            <button type="button" id="altul">Make another</button>
+          </div>
+        </div>
+
+        <button type="button" id="sunet" aria-pressed="true">Sound: on</button>
+      </div>
+
+      <section id="salvate" hidden>
+        <h2>Your bentos</h2>
+        <ul id="lista-salvate"></ul>
+      </section>
+
+    </main>
+
+    <footer>
+      <p>&copy; 2026 miniieca &middot; <a href="https://www.youtube.com/@miniieca" target="_blank" rel="noopener">YouTube</a></p>
+    </footer>
+
+  </body>
+
+</html>

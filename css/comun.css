@@ -1,0 +1,388 @@
+
+
+:root {
+  --font-mic: "BioRhyme", serif;
+  --font-mare: "Cherry Bomb One", sans-serif;
+  --font-important: "cooper-black-std", "Caprasimo", "Cherry Bomb One", serif;
+  --font-evidentiere: "Shrikhand", "Cherry Bomb One", serif;
+
+  --turcoaz: #51ccc0;
+  --roz: #ffafbc;
+  --somon: #fe9393;
+  --mov-inchis: #0d0062;
+
+  --umbra-contur: -1px -1px 0 var(--mov-inchis), 1px -1px 0 var(--mov-inchis), -1px 1px 0 var(--mov-inchis), 1px 1px 0 var(--mov-inchis), 0.07em 0.07em 0 var(--mov-inchis), 0 0.3em 0.8em rgba(190, 70, 95, 0.75);
+}
+
+html {
+  font-size: clamp(15px, 0.8125rem + 0.3vw, 19px);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--mov-inchis);
+  color: white;
+  font-family: var(--font-mic);
+  line-height: 1.6;
+}
+
+h1,
+h2 {
+  font-weight: normal;
+}
+
+h1 {
+  font-family: var(--font-important);
+  font-size: clamp(2.5rem, 8vw, 5rem);
+  color: white;
+  line-height: 1.1;
+}
+
+h2 {
+  font-family: var(--font-important);
+}
+
+main {
+  max-width: 70rem;
+  margin: 0 auto;
+  padding: 6rem 1.5rem 2rem;
+  text-shadow: 0 0.1em 0.4em rgba(13, 0, 98, 0.7);
+}
+
+
+
+#fundal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url("../img/grain.svg");
+  opacity: 0.1;
+  z-index: -1;
+  pointer-events: none;
+}
+
+
+/* meniul ascuns */
+
+#meniu-toggle {
+  position: absolute;
+  opacity: 0;
+}
+
+header label {
+  position: fixed;
+  top: 1rem;
+  left: 1rem;
+  z-index: 10;
+  width: 3.5rem;
+  height: 3.5rem;
+  border: 2px solid white;
+  border-radius: 50%;
+  background-color: rgba(15, 5, 35, 0.4);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.3s, background-color 0.5s, color 0.5s;
+}
+
+header label:hover {
+  transform: scale(1.1);
+}
+
+#meniu-toggle:checked + label {
+  background-color: white;
+  color: var(--mov-inchis);
+}
+
+.icon-casa {
+  width: 1.8rem;
+  height: 1.8rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.doar-cititor {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+#meniu-toggle:focus-visible + label {
+  outline: 2px solid white;
+  outline-offset: 3px;
+}
+
+header nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 9;
+  background-color: rgba(15, 5, 35, 0.4);
+  border-bottom: 2px solid white;
+  transform: translateY(-100%);
+  opacity: 0;
+  visibility: hidden;
+  transition: transform 0.5s, opacity 0.3s, visibility 0.5s;
+}
+
+#meniu-toggle:checked ~ nav {
+  transform: translateY(0);
+  opacity: 1;
+  visibility: visible;
+}
+
+header ul {
+  list-style: none;
+  margin: 0;
+  padding: 1.5rem 1.5rem 1.5rem 6rem;
+  display: flex;
+  gap: 2.5rem;
+}
+
+header nav a {
+  color: white;
+  text-decoration: none;
+  font-family: var(--font-important);
+  font-size: 1.3rem;
+  transition: color 0.3s;
+}
+
+header nav a:hover {
+  color: var(--roz);
+}
+
+
+/* butoanele de sus: mișcare și limbă */
+
+.butoane-sus {
+  position: absolute;
+  top: 1.4rem;
+  right: 1rem;
+  z-index: 10;
+  display: flex;
+  gap: 0.6rem;
+}
+
+header .butoane-sus button {
+  padding: 0.4rem 1rem;
+  border: 2px solid white;
+  border-radius: 2rem;
+  background-color: rgba(15, 5, 35, 0.4);
+  color: white;
+  font-family: var(--font-mare);
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+header .butoane-sus button:hover {
+  background-color: white;
+  color: var(--mov-inchis);
+}
+
+html:lang(en) .limba-ro,
+html:lang(ro) .limba-en {
+  opacity: 0.6;
+}
+
+
+/* mișcarea oprită; clasa e pusă de js/miscare.js */
+
+.fara-miscare * {
+  animation: none !important;
+  transition: none !important;
+}
+
+/* fără ridicare la hover: brusc, ar pâlpâi când mouse-ul stă pe margine */
+
+.fara-miscare .produs:hover,
+.fara-miscare .raspuns:hover,
+.fara-miscare .buton-quiz:hover,
+.fara-miscare .logo a:hover,
+.fara-miscare .punct:hover {
+  transform: none !important;
+}
+
+.porneste,
+.fara-miscare .opreste {
+  display: none;
+}
+
+.fara-miscare .porneste {
+  display: inline;
+}
+
+
+footer {
+  text-align: center;
+  font-size: 0.8rem;
+  padding: 2rem 1rem;
+  border-top: 2px dashed rgba(255, 255, 255, 0.5);
+}
+
+footer a {
+  color: white;
+}
+
+
+.coming-soon::after {
+  content: "coming soon";
+  display: inline-block;
+  vertical-align: middle;
+  margin: 0.4rem;
+  padding: 0.2rem 0.7rem;
+  background-color: white;
+  color: var(--mov-inchis);
+  border-radius: 1rem;
+  font-family: var(--font-mic);
+  font-size: 0.75rem;
+  line-height: 1.4;
+  letter-spacing: normal;
+}
+
+html:lang(ro) .coming-soon::after {
+  content: "în curând";
+}
+
+.bula,
+.buton-diorama,
+.inchide,
+.coming-soon::after {
+  text-shadow: none;
+}
+
+.video-hover {
+  cursor: pointer;
+}
+
+
+
+
+.bula {
+  width: 12rem;
+  height: 10rem;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background-color: var(--roz);
+  color: var(--mov-inchis);
+  font-family: var(--font-mare);
+  font-size: 1.3rem;
+  line-height: 1.2;
+  text-decoration: none;
+  border-radius: 50% 45% 55% 50% / 55% 50% 45% 50%;
+  cursor: pointer;
+  animation: plutire 4s ease-in-out infinite;
+  transition: background-color 0.3s;
+}
+
+.bula:hover {
+  background-color: var(--somon);
+}
+
+a.bula:not([href]) {
+  background-color: var(--somon);
+  cursor: default;
+}
+
+@keyframes plutire {
+  0%,
+  100% {
+    transform: translateY(0) rotate(-3deg);
+    box-shadow: 0 1.5rem 2rem rgba(13, 0, 98, 0.45);
+  }
+  50% {
+    transform: translateY(-0.8rem) rotate(3deg);
+    box-shadow: 0 2.5rem 2.5rem rgba(13, 0, 98, 0.25);
+  }
+}
+
+.inchide {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.6rem;
+  height: 2.6rem;
+  border: 2px solid white;
+  border-radius: 50%;
+  background-color: rgba(13, 0, 98, 0.6);
+  color: white;
+  font-family: Arial, sans-serif;
+  font-size: 1.6rem;
+  line-height: 1;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.3s, color 0.3s, transform 0.3s;
+}
+
+.inchide:hover {
+  background-color: var(--roz);
+  color: var(--mov-inchis);
+  transform: rotate(90deg);
+}
+
+
+
+
+
+
+
+
+/* tabletă: linkurile din meniu stau sub butoane */
+
+@media (max-width: 800px) {
+
+  header ul {
+    padding: 5.5rem 1.5rem 1.5rem;
+  }
+}
+
+
+/* telefon */
+
+@media (max-width: 600px) {
+
+  header ul {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .bula {
+    width: 10rem;
+    height: 8.5rem;
+    font-size: 1.1rem;
+  }
+}
