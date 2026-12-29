@@ -43,6 +43,7 @@ fetch(limba === "ro" ? "data/quiz-ro.json" : "data/quiz.json")
   .then(function (continut) {
     date = continut;
     deseneazaRaftul();
+    deseneazaPasaportul();
     butonStart.disabled = false;
 
     // legătura secretă din pagina cu diorame
@@ -300,6 +301,10 @@ document.getElementById("buton-treci").addEventListener("click", function () {
 });
 
 inapoi.addEventListener("click", function () {
+  // un răspuns tocmai ales e încă în așteptare
+  if (asteapta) {
+    return;
+  }
   alese.pop();
   arataPasul();
 });
@@ -311,34 +316,56 @@ function citestePasaportul() {
   return salvat ? JSON.parse(salvat) : [];
 }
 
+// o lume are o singură ștampilă, cu ultimul rezultat
 function stampileaza(lume) {
-  const pasaport = citestePasaportul();
-  const vizitata = pasaport.some(function (stampila) {
-    return stampila.world === lume;
+  const azi = new Date().toLocaleDateString(limba === "ro" ? "ro-RO" : "en-GB", { day: "numeric", month: "short" });
+  const pasaport = citestePasaportul().filter(function (stampila) {
+    return stampila.world !== lume;
   });
-  if (!vizitata) {
-    const azi = new Date().toLocaleDateString(limba === "ro" ? "ro-RO" : "en-GB", { day: "numeric", month: "short" });
-    pasaport.push({ world: lume, date: azi });
-    localStorage.setItem(CHEIE_PASAPORT, JSON.stringify(pasaport));
-  }
+  // numărul fiecărui răspuns ales; din ele se reface rezultatul
+  const numere = alese.map(function (raspuns, i) {
+    return date.scenes[i].answers.indexOf(raspuns);
+  });
+  pasaport.push({ world: lume, date: azi, answers: numere });
+  localStorage.setItem(CHEIE_PASAPORT, JSON.stringify(pasaport));
 }
 
+// pașaportul e și la început, și la rezultat
 function deseneazaPasaportul() {
-  const locuri = document.getElementById("pasaport");
   const pasaport = citestePasaportul();
-  locuri.replaceChildren();
+  document.getElementById("pasaport-start").hidden = pasaport.length === 0;
 
-  date.order.forEach(function (lume) {
-    const stampila = pasaport.find(function (intrare) {
-      return intrare.world === lume;
+  document.querySelectorAll(".pasaport").forEach(function (locuri) {
+    locuri.replaceChildren();
+    date.order.forEach(function (lume) {
+      const stampila = pasaport.find(function (intrare) {
+        return intrare.world === lume;
+      });
+      const loc = creeaza(stampila ? "button" : "div", "stampila", "");
+      if (stampila) {
+        loc.classList.add("obtinuta");
+        loc.title = date.worlds[lume].name;
+        loc.append(creeazaDesen("w-" + lume, 64), creeaza("small", "", stampila.date));
+        loc.addEventListener("click", function () {
+          refaRezultatul(stampila);
+        });
+      }
+      locuri.append(loc);
     });
-    const loc = creeaza("div", "stampila", "");
-    if (stampila) {
-      loc.classList.add("obtinuta");
-      loc.append(creeazaDesen("w-" + lume, 64), creeaza("small", "", stampila.date));
-    }
-    locuri.append(loc);
   });
+}
+
+// ștampilele vechi nu au răspunsuri: se deschide doar lumea
+function refaRezultatul(stampila) {
+  if (stampila.answers) {
+    lumeaMea = stampila.world;
+    alese = stampila.answers.map(function (numar, i) {
+      return date.scenes[i].answers[numar];
+    });
+    arataRezultatul();
+  }
+  sectiuneLume.hidden = true; // ca pagina să se deschidă de sus
+  deschideLumea(stampila.world);
 }
 
 
@@ -400,6 +427,8 @@ function arataRezultatul() {
   const vecina = gasesteVecina(clasament);
   const motive = document.getElementById("motive");
 
+  document.getElementById("prieten-desen").setAttribute("href", DESENE + completeaza("f-{drawing}"));
+  document.getElementById("prieten-text").textContent = completeaza(t("Your friend in this world will always be {friend}."));
   document.getElementById("putere-dorita").textContent = lume.wish;
   document.getElementById("putere-reala").textContent = lume.gift;
   document.getElementById("obiect-desen").setAttribute("href", DESENE + numeDesen(obiectul()));
@@ -545,6 +574,10 @@ function mergiLa(directie) {
 
   vitrina.classList.add("se-schimba");
   setTimeout(function () {
+    // galeria a fost deschisă între timp
+    if (sectiuneLume.hidden) {
+      return;
+    }
     deschideLumea(date.order[urmatoarea]);
     vitrina.classList.add("cu-sageti");
   }, durata);

@@ -63,6 +63,11 @@
         <h1>Which miniiverse do you belong to?</h1>
         <p id="mesaj">One night, twelve questions and a snail in uniform. It takes about six minutes.</p>
         <button id="buton-start" class="bula" disabled>Fall asleep</button>
+        <div id="pasaport-start" hidden>
+          <h2>Your passport</h2>
+          <p>Click a stamp to see your result again.</p>
+          <div class="pasaport"></div>
+        </div>
       </section>
 
       <section id="scena" hidden>
@@ -117,6 +122,10 @@
         </div>
 
         <div id="rezultat" class="text-lume">
+          <div class="obiect prieten">
+            <svg viewBox="-36 -88 72 90" aria-hidden="true"><use id="prieten-desen"/></svg>
+            <p id="prieten-text"></p>
+          </div>
           <dl class="puteri">
             <div>
               <dt>The power this world gives you</dt>
@@ -144,7 +153,7 @@
             <ul id="motive"></ul>
           </details>
           <h2>Your passport</h2>
-          <div id="pasaport"></div>
+          <div class="pasaport"></div>
           <div class="butoane">
             <button id="din-nou" class="buton-quiz">Play again</button>
             <button id="buton-exploreaza" class="buton-quiz">Explore other tiny worlds</button>
